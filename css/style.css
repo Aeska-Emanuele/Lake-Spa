@@ -1665,6 +1665,383 @@ h2 em {
   margin: 15px 0 0;
 }
 
+/* NOVA PÁGINA DE PROCEDIMENTOS */
+
+/* Catálogo */
+
+.catalogo-procedimentos {
+  width: min(var(--content-width), 100%);
+  margin: 0 auto;
+}
+
+.catalogo-titulo {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.catalogo-titulo h2 {
+  color: var(--color-primary-dark);
+  margin: 0 0 17px;
+}
+
+.catalogo-titulo p {
+  color: var(--lake-muted);
+  line-height: 1.8;
+  margin: 0 auto;
+}
+
+
+/* Menu de categorias */
+
+.catalogo-filtros {
+  display: grid;
+}
+
+.catalogo-filtro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 10px;
+  border: 1px solid var(--lake-line);
+  border-radius: 15px;
+  background: transparent;
+  color: var(--color-primary);
+  text-align: center;
+  cursor: pointer;
+  transition: background .3s ease, color .3s ease;
+}
+
+.catalogo-filtro img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.catalogo-filtro:hover,
+.catalogo-filtro.ativo {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.catalogo-filtro:hover img,
+.catalogo-filtro.ativo img {
+  filter: brightness(0) invert(1);
+}
+
+
+/* Campo de busca */
+
+.catalogo-busca {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.catalogo-busca input {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 22px;
+  border: 1px solid var(--lake-line);
+  border-radius: 30px;
+  background: #fff;
+  color: var(--color-primary-dark);
+}
+
+.catalogo-busca input::placeholder {
+  color: var(--lake-muted);
+}
+
+
+/* Cards dos procedimentos */
+
+.catalogo-grid {
+  display: grid;
+}
+
+.catalogo-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--lake-line);
+  background: #fff;
+}
+
+.catalogo-foto {
+  overflow: hidden;
+  background: var(--lake-sage);
+}
+
+.catalogo-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform .5s ease;
+}
+
+.catalogo-card:hover .catalogo-foto img {
+  transform: scale(1.04);
+}
+
+.catalogo-conteudo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.catalogo-categoria {
+  color: var(--color-primary);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.catalogo-conteudo h3 {
+  color: var(--color-primary-dark);
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 12px 0;
+}
+
+.catalogo-descricao {
+  color: var(--lake-muted);
+  line-height: 1.85;
+  margin: 0 0 20px;
+}
+
+.catalogo-informacoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid var(--lake-line);
+}
+
+.catalogo-duracao {
+  color: var(--lake-muted);
+  font-size: 12px;
+}
+
+.catalogo-valor {
+  color: var(--color-primary-dark);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.catalogo-conteudo .massage-cta {
+  margin: 25px auto 0;
+}
+
+.catalogo-aviso,
+.catalogo-vazio {
+  color: var(--lake-muted);
+  font-size: 12px;
+  text-align: center;
+  line-height: 1.8;
+  margin: 30px auto 0;
+}
+
+
+/* Lake Vitality */
+
+.vitality-section {
+  display: grid;
+  align-items: center;
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.vitality-photo {
+  overflow: hidden;
+}
+
+.vitality-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.vitality-copy {
+  min-width: 0;
+}
+
+.vitality-copy h2 {
+  color: #fff;
+  margin: 0 0 20px;
+}
+
+.vitality-copy > p {
+  color: #fff;
+  line-height: 1.85;
+}
+
+.vitality-beneficios {
+  display: grid;
+  gap: 15px;
+}
+
+.vitality-beneficio {
+  display: flex;
+  flex-direction: column;
+  padding: 15px 5px;
+  border-top: 1px solid rgba(255, 255, 255, .4);
+  text-align: center;
+}
+
+.vitality-beneficio strong {
+  font-family: var(--font-title);
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.vitality-beneficio span {
+  font-size: 11px;
+}
+
+.vitality-copy .massage-cta {
+  margin: 30px auto 0;
+}
+
+
+/* Saúde integrada e voucher presente */
+
+.saude-integrada-section,
+.procedimentos-voucher {
+  display: grid;
+  align-items: center;
+  width: min(var(--content-width), 100%);
+  margin: 0 auto;
+}
+
+.saude-integrada-copy,
+.procedimentos-voucher-copy {
+  min-width: 0;
+}
+
+.saude-integrada-copy h2,
+.procedimentos-voucher-copy h2 {
+  color: var(--color-primary-dark);
+  margin: 0 0 20px;
+}
+
+.saude-integrada-copy p,
+.procedimentos-voucher-copy p {
+  color: var(--lake-muted);
+  line-height: 1.85;
+}
+
+.saude-integrada-photo,
+.procedimentos-voucher-photo {
+  overflow: hidden;
+}
+
+.saude-integrada-photo img,
+.procedimentos-voucher-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.saude-integrada-beneficios {
+  display: grid;
+  padding: 0;
+  list-style: none;
+  margin: 25px 0;
+}
+
+.saude-integrada-beneficios li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--lake-line);
+}
+
+.saude-integrada-beneficios li::before {
+  content: "✓";
+  color: var(--color-primary);
+  margin-right: 10px;
+}
+
+.saude-integrada-valor strong {
+  color: var(--color-primary-dark);
+  font-size: 22px;
+}
+
+.saude-integrada-copy .massage-cta,
+.procedimentos-voucher-copy .massage-cta {
+  margin: 25px auto 0;
+}
+
+
+/* Etiqueta do Spa */
+
+.procedimentos-faq {
+  width: min(900px, 100%);
+  margin: 0 auto;
+}
+
+.procedimentos-faq-heading {
+  text-align: center;
+}
+
+.procedimentos-faq-heading h2 {
+  color: var(--color-primary-dark);
+  margin: 0 0 17px;
+}
+
+.procedimentos-faq-heading p {
+  color: var(--lake-muted);
+}
+
+.procedimentos-faq-item {
+  border-bottom: 1px solid var(--lake-line);
+}
+
+.procedimentos-faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  color: var(--color-primary-dark);
+  font-weight: 500;
+  cursor: pointer;
+  list-style: none;
+}
+
+.procedimentos-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.procedimentos-faq-item summary::after {
+  content: "+";
+  flex-shrink: 0;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.procedimentos-faq-item[open] summary::after {
+  content: "−";
+}
+
+.procedimentos-faq-resposta {
+  color: var(--lake-muted);
+  line-height: 1.85;
+  padding-bottom: 20px;
+}
+
+.procedimentos-faq-resposta p {
+  margin: 0 0 10px;
+}
+
+
 
 /* História da Grasi */
 .detail-story.grasi-story {
@@ -2317,6 +2694,193 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
 .corporativo-diferencial p {
   font-size: 13px;
 }
+
+/* PROCEDIMENTOS - DESKTOP */
+
+/* Primeira seção */
+
+.hero.hero-procedimentos {
+  grid-template-columns: 1fr;
+  min-height: 400px;
+  padding: 60px 32px;
+  background-image: url("../assets/imagens/procedimentos-desktop.jpg");
+  background-position: center;
+}
+
+.hero-procedimentos .hero-copy {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero-procedimentos h1 {
+  font-size: clamp(48px, 5vw, 72px);
+  transform: none;
+  margin: 0 0 24px;
+}
+
+.hero-procedimentos .hero-copy > p:not(.eyebrow) {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+  transform: none;
+  font-size: 16px;
+}
+
+
+/* Catálogo */
+
+.catalogo-procedimentos {
+  padding: 80px 24px;
+}
+
+.catalogo-titulo h2 {
+  font-size: 52px;
+}
+
+.catalogo-titulo p {
+  font-size: 14px;
+}
+
+
+/* Categorias */
+
+.catalogo-filtros {
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 10px;
+  margin: 40px auto 30px;
+}
+
+.catalogo-filtro {
+  min-height: 110px;
+  font-size: 11px;
+}
+
+.catalogo-busca {
+  margin-bottom: 40px;
+}
+
+
+/* Cards */
+
+.catalogo-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.catalogo-card {
+  border-radius: 75px 15px 75px 15px;
+}
+
+.catalogo-foto {
+  height: 260px;
+}
+
+.catalogo-conteudo {
+  padding: 25px;
+}
+
+.catalogo-conteudo h3 {
+  font-size: 28px;
+}
+
+.catalogo-descricao {
+  font-size: 13px;
+}
+
+
+/* Lake Vitality */
+
+.vitality-section {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 70px;
+  padding: 70px max(32px, calc((100% - var(--content-width)) / 2));
+}
+
+.vitality-photo {
+  height: 450px;
+  border-radius: 75px 15px 75px 15px;
+}
+
+.vitality-copy h2 {
+  font-size: 58px;
+}
+
+.vitality-copy > p {
+  font-size: 14px;
+}
+
+.vitality-beneficios {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 35px 0;
+}
+
+.vitality-beneficio strong {
+  font-size: 30px;
+}
+
+
+/* Saúde integrada e voucher */
+
+.saude-integrada-section,
+.procedimentos-voucher {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 70px;
+  padding: 80px 24px;
+}
+
+.saude-integrada-copy h2,
+.procedimentos-voucher-copy h2 {
+  font-size: 48px;
+}
+
+.saude-integrada-copy p,
+.procedimentos-voucher-copy p {
+  font-size: 14px;
+}
+
+.saude-integrada-photo {
+  height: 520px;
+  border-radius: 75px 15px 75px 15px;
+}
+
+.procedimentos-voucher-photo {
+  height: 380px;
+  border-radius: 75px 15px 75px 15px;
+}
+
+.saude-integrada-beneficios {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 25px;
+  font-size: 12px;
+}
+
+
+/* Etiqueta do Spa */
+
+.procedimentos-faq {
+  padding: 60px 24px 80px;
+}
+
+.procedimentos-faq-heading {
+  margin-bottom: 40px;
+}
+
+.procedimentos-faq-heading h2 {
+  font-size: 48px;
+}
+
+.procedimentos-faq-item summary {
+  padding: 22px 0;
+  font-size: 15px;
+}
+
+.procedimentos-faq-resposta {
+  font-size: 13px;
+}
+
+
 
 
 }
@@ -2980,6 +3544,228 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
 .corporativo-diferencial p {
   font-size: 12px;
 }
+
+/* PROCEDIMENTOS - MOBILE */
+
+/* Primeira seção */
+
+.hero.hero-procedimentos {
+  grid-template-columns: 1fr;
+  min-height: 350px;
+  padding: 45px 24px;
+  background-image: url("../assets/imagens/procedimentos-mobile.jpg");
+  background-position: center;
+  background-attachment: scroll;
+}
+
+.hero-procedimentos .hero-copy {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+}
+
+.hero-procedimentos h1 {
+  font-size: clamp(34px, 8vw, 46px);
+  transform: none;
+  margin: 0 0 20px;
+}
+
+.hero-procedimentos h1 em {
+  white-space: normal;
+}
+
+.hero-procedimentos .hero-copy > p:not(.eyebrow) {
+  width: 100%;
+  margin: 0 auto;
+  transform: none;
+  font-size: 13px;
+  text-align: center;
+}
+
+
+/* Catálogo */
+
+.catalogo-procedimentos {
+  padding: 45px 20px;
+}
+
+.catalogo-titulo h2 {
+  font-size: 36px;
+}
+
+.catalogo-titulo p {
+  font-size: 13px;
+}
+
+
+/* Categorias deslizantes */
+
+.catalogo-filtros {
+  grid-template-columns: none;
+  grid-auto-flow: column;
+  grid-auto-columns: 105px;
+  gap: 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin: 25px 0;
+  padding: 5px 0 10px;
+}
+
+.catalogo-filtros::-webkit-scrollbar {
+  display: none;
+}
+
+.catalogo-filtro {
+  min-height: 100px;
+  font-size: 10px;
+}
+
+.catalogo-filtro img {
+  width: 28px;
+  height: 28px;
+}
+
+.catalogo-busca {
+  margin-bottom: 30px;
+}
+
+
+/* Cards */
+
+.catalogo-grid {
+  grid-template-columns: 1fr;
+  gap: 25px;
+}
+
+.catalogo-card {
+  border-radius: 42px 12px 42px 12px;
+}
+
+.catalogo-foto {
+  height: 240px;
+}
+
+.catalogo-conteudo {
+  padding: 24px;
+}
+
+.catalogo-conteudo h3 {
+  font-size: 26px;
+}
+
+.catalogo-descricao {
+  font-size: 13px;
+}
+
+
+/* Lake Vitality */
+
+.vitality-section {
+  grid-template-columns: 1fr;
+  gap: 30px;
+  padding: 45px 24px;
+}
+
+.vitality-photo {
+  height: 280px;
+  border-radius: 42px 12px 42px 12px;
+}
+
+.vitality-copy {
+  text-align: center;
+}
+
+.vitality-copy h2 {
+  font-size: 42px;
+}
+
+.vitality-copy > p {
+  font-size: 13px;
+}
+
+.vitality-beneficios {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 25px 0;
+}
+
+.vitality-beneficio strong {
+  font-size: 22px;
+}
+
+.vitality-beneficio span {
+  font-size: 10px;
+}
+
+
+/* Saúde integrada e voucher */
+
+.saude-integrada-section,
+.procedimentos-voucher {
+  grid-template-columns: 1fr;
+  gap: 30px;
+  padding: 45px 24px;
+}
+
+.saude-integrada-copy,
+.procedimentos-voucher-copy {
+  text-align: center;
+}
+
+.saude-integrada-copy h2,
+.procedimentos-voucher-copy h2 {
+  font-size: 36px;
+}
+
+.saude-integrada-copy p,
+.procedimentos-voucher-copy p {
+  font-size: 13px;
+}
+
+.saude-integrada-photo,
+.procedimentos-voucher-photo {
+  height: 280px;
+  border-radius: 42px 12px 42px 12px;
+}
+
+.saude-integrada-photo {
+  grid-row: 1;
+}
+
+.saude-integrada-beneficios {
+  grid-template-columns: 1fr;
+  text-align: left;
+  font-size: 12px;
+}
+
+/* Etiqueta do Spa */
+
+.procedimentos-faq {
+  padding: 40px 24px 50px;
+}
+
+.procedimentos-faq-heading {
+  margin-bottom: 25px;
+}
+
+.procedimentos-faq-heading h2 {
+  font-size: 36px;
+}
+
+.procedimentos-faq-heading p {
+  font-size: 13px;
+}
+
+.procedimentos-faq-item summary {
+  padding: 18px 0;
+  font-size: 13px;
+}
+
+.procedimentos-faq-resposta {
+  font-size: 12px;
+}
+
 
 
 }

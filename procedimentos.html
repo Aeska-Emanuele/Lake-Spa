@@ -2,39 +2,48 @@
 <html lang="pt-BR">
 
 <head>
+
   <meta charset="utf-8">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
 
-  <meta
-    name="description"
-    content="Conheça os procedimentos do Lake Spa e encontre a experiência ideal para o seu momento de cuidado e bem-estar."
-  >
+  <meta name="description"
+        content="Conheça os procedimentos, massagens, Day Spas e experiências de bem-estar do Lake Spa em Lagoa Santa.">
 
   <meta name="theme-color" content="#789582">
 
-  <meta property="og:title" content="Procedimentos | Lake Spa">
-  <meta
-    property="og:description"
-    content="Conheça os procedimentos e experiências do Lake Spa."
-  >
+  <meta property="og:title"
+        content="Procedimentos | Lake Spa">
+
+  <meta property="og:description"
+        content="Encontre sua experiência de cuidado e bem-estar no Lake Spa.">
+
   <meta property="og:type" content="website">
 
   <title>Procedimentos | Lake Spa</title>
 
-  <link rel="icon" href="assets/icones/favicon.svg" type="image/svg+xml">
+  <link rel="icon"
+        href="assets/icones/favicon.svg"
+        type="image/svg+xml">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
 
   <link
     href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap"
-    rel="stylesheet"
-  >
+    rel="stylesheet">
 
   <link rel="stylesheet" href="css/style.css">
 
   <script src="js/script.js" defer></script>
+
+  <script src="js/procedimentos.js" defer></script>
+
 </head>
 
 <body>
@@ -50,8 +59,14 @@
 
     <div class="header-inner">
 
-       <a class="brand" href="index.html" aria-label="Lake Spa, início">
-       <img src="assets/imagens/icones/logo-spa-removebg-preview.png" alt="Logo-Lake-Spa">
+      <a class="brand"
+         href="index.html"
+         aria-label="Lake Spa, início">
+
+        <img
+          src="assets/imagens/icones/logo-spa-removebg-preview.png"
+          alt="Logo Lake Spa">
+
       </a>
 
       <button
@@ -59,23 +74,47 @@
         type="button"
         aria-label="Abrir menu"
         aria-controls="site-navigation"
-        aria-expanded="false"
-      >
+        aria-expanded="false">
+
         <span></span>
         <span></span>
         <span></span>
+
       </button>
 
-      <nav class="site-nav" id="site-navigation" aria-label="Navegação principal">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="grasi.html">Conheça Grasiela Dias</a>
-        <a href="procedimentos.html" aria-current="page">Procedimentos</a>
-        <a href="planos.html">Seja um Franqueado</a>
-        <a href="index.html#voucher" aria-current="page">Voucher presente</a>
+      <nav class="site-nav"
+           id="site-navigation"
+           aria-label="Navegação principal">
+
+        <a href="index.html">Home</a>
+
+        <a href="grasi.html">
+          Conheça Grasiela Dias
+        </a>
+
+        <a href="procedimentos.html"
+           aria-current="page">
+          Procedimentos
+        </a>
+
+        <a href="planos.html">
+          Seja um Franqueado
+        </a>
+
+        <a href="index.html#voucher">
+          Voucher presente
+        </a>
+
       </nav>
 
-      <a class="header-cta" href="https://lakespaselect.com/">Agende seu momento <span aria-hidden="true">↗</span></a>
-    
+      <a class="header-cta"
+         href="https://lakespaselect.com/">
+
+        Agende seu momento
+        <span aria-hidden="true">↗</span>
+
+      </a>
+
     </div>
 
   </header>
@@ -84,294 +123,721 @@
   <main id="conteudo">
 
 
-    <!-- HERO -->
+    <!-- ================================= -->
+    <!-- 01 - HERO                         -->
+    <!-- ================================= -->
 
-    <section class="detail-hero procedures-hero">
+    <section class="hero hero-procedimentos" id="inicio">
 
-      <div class="detail-copy">
-
-        <p class="eyebrow">
-          LAKE SPA
-        </p>
+      <div class="hero-copy">
 
         <h1>
-          Procedimentos para
+          Experiências para
           <em>cuidar de você.</em>
         </h1>
 
         <p>
-          Encontre a experiência que combina com o seu momento.
-          Conheça nossas opções de cuidado, bem-estar e relaxamento.
+          Permita-se desacelerar, renovar suas energias
+          e descobrir novas formas de cuidar de si.
         </p>
-
-      </div>
-
-
-      <div class="detail-photo procedures-hero-photo">
-
-        <span>
-          ESPAÇO PARA FOTO
-        </span>
-
-        <small>
-          Imagem do Lake Spa
-        </small>
 
       </div>
 
     </section>
 
 
-    <!-- INTRODUÇÃO -->
+    <!-- ================================= -->
+    <!-- 02 - CATÁLOGO DE PROCEDIMENTOS    -->
+    <!-- ================================= -->
 
-    <section class="detail-story procedures-intro">
+    <section class="catalogo-procedimentos"
+             id="experiencias">
 
-      <p class="eyebrow">
-        NOSSAS EXPERIÊNCIAS
-      </p>
-
-      <h2>
-        Um momento para
-        <em>você.</em>
-      </h2>
-
-      <p>
-        Cada procedimento foi pensado para proporcionar uma experiência
-        de cuidado, presença e bem-estar. Conheça as opções disponíveis
-        e escolha o momento que mais combina com você.
-      </p>
-
-    </section>
-
-
-    <!-- PROCEDIMENTOS -->
-
-    <section class="procedures-list">
-
-      <div class="procedures-heading">
-
-        <p class="eyebrow">
-          PROCEDIMENTOS
-        </p>
+      <div class="catalogo-titulo">
 
         <h2>
-          Encontre o seu momento.
+          Encontre sua experiência.
         </h2>
+
+        <p>
+          Do relaxamento profundo ao cuidado integrativo,
+          descubra experiências pensadas para diferentes
+          momentos da sua vida.
+        </p>
 
       </div>
 
 
-      <div class="procedure-grid">
+      <!-- CATEGORIAS -->
+
+      <nav class="catalogo-filtros"
+           aria-label="Categorias de procedimentos">
 
 
-        <!-- PROCEDIMENTO 01 -->
+        <!-- TODOS -->
 
-        <article class="procedure-card">
+        <button
+          type="button"
+          class="catalogo-filtro ativo"
+          data-categoria="todos"
+          aria-pressed="true">
 
-          <div class="procedure-photo">
-            <span>FOTO</span>
+          <img
+            src="assets/imagens/icones/todos.svg"
+            alt="">
+
+          <span>Todos</span>
+
+        </button>
+
+
+        <!-- DAY SPA -->
+
+        <button
+          type="button"
+          class="catalogo-filtro"
+          data-categoria="day-spa"
+          aria-pressed="false">
+
+          <img
+            src="assets/imagens/icones/day-spa.svg"
+            alt="">
+
+          <span>Day Spa</span>
+
+        </button>
+
+
+        <!-- RELAXAMENTO -->
+
+        <button
+          type="button"
+          class="catalogo-filtro"
+          data-categoria="relaxamento"
+          aria-pressed="false">
+
+          <img
+            src="assets/imagens/icones/relaxamento.svg"
+            alt="">
+
+          <span>Relaxamento</span>
+
+        </button>
+
+
+        <!-- BANHOS -->
+
+        <button
+          type="button"
+          class="catalogo-filtro"
+          data-categoria="banhos"
+          aria-pressed="false">
+
+          <img
+            src="assets/imagens/icones/banhos.svg"
+            alt="">
+
+          <span>Banhos terapêuticos</span>
+
+        </button>
+
+
+        <!-- CASAL -->
+
+        <button
+          type="button"
+          class="catalogo-filtro"
+          data-categoria="casal"
+          aria-pressed="false">
+
+          <img
+            src="assets/imagens/icones/casal.svg"
+            alt="">
+
+          <span>Casal</span>
+
+        </button>
+
+
+        <!-- GESTANTES E INFANTIS -->
+
+        <button
+          type="button"
+          class="catalogo-filtro"
+          data-categoria="gestantes"
+          aria-pressed="false">
+
+          <img
+            src="assets/imagens/icones/gestantes.svg"
+            alt="">
+
+          <span>Gestantes e infantis</span>
+
+        </button>
+
+
+        <!-- ESTÉTICA -->
+
+        <button
+          type="button"
+          class="catalogo-filtro"
+          data-categoria="estetica"
+          aria-pressed="false">
+
+          <img
+            src="assets/imagens/icones/estetica.svg"
+            alt="">
+
+          <span>Estética integrativa</span>
+
+        </button>
+
+
+        <!-- SAÚDE INTEGRADA -->
+
+        <button
+          type="button"
+          class="catalogo-filtro"
+          data-categoria="saude"
+          aria-pressed="false">
+
+          <img
+            src="assets/imagens/icones/saude.svg"
+            alt="">
+
+          <span>Saúde integrada</span>
+
+        </button>
+
+
+        <!-- PACOTES -->
+
+        <button
+          type="button"
+          class="catalogo-filtro"
+          data-categoria="pacotes"
+          aria-pressed="false">
+
+          <img
+            src="assets/imagens/icones/pacotes.svg"
+            alt="">
+
+          <span>Pacotes</span>
+
+        </button>
+
+      </nav>
+
+
+      <!-- CAMPO DE BUSCA -->
+
+      <div class="catalogo-busca">
+
+        <input
+          type="search"
+          id="buscar-procedimento"
+          placeholder="Qual experiência você procura?"
+          aria-label="Buscar procedimento">
+
+      </div>
+
+
+      <!-- LISTAGEM DINÂMICA -->
+
+      <div class="catalogo-grid"
+           id="lista-procedimentos">
+
+        <!--
+          Os procedimentos serão inseridos
+          automaticamente pelo JavaScript.
+        -->
+
+      </div>
+
+
+      <!-- BUSCA SEM RESULTADOS -->
+
+      <p class="catalogo-vazio"
+         id="catalogo-vazio"
+         role="status"
+         hidden>
+
+        Nenhum procedimento encontrado.
+        Experimente buscar por outro nome.
+
+      </p>
+
+      <noscript>
+        Ative o JavaScript para visualizar nosso catálogo
+        ou entre em contato pelo WhatsApp.
+      </noscript>
+
+
+      <!-- INFORMAÇÕES ADICIONAIS -->
+
+      <p class="catalogo-aviso">
+
+        Todos os procedimentos são realizados mediante
+        agendamento prévio. Consulte nossa equipe sobre
+        disponibilidade, condições de pagamento e valores
+        para datas especiais.
+
+      </p>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- 03 - LAKE VITALITY                -->
+    <!-- ================================= -->
+
+    <section class="vitality-section"
+             id="lake-vitality">
+
+      <div class="vitality-photo">
+
+        <img
+          src="assets/imagens/lake-vitality.jpg"
+          alt="Experiência Lake Vitality"
+          loading="lazy">
+
+      </div>
+
+      <div class="vitality-copy">
+
+        <h2>
+          Lake <em>Vitality.</em>
+        </h2>
+
+        <p>
+          Transforme o autocuidado em parte da sua rotina.
+          Uma jornada de bem-estar com liberdade para
+          escolher suas experiências e aproveitar
+          condições exclusivas.
+        </p>
+
+        <div class="vitality-beneficios">
+
+          <div class="vitality-beneficio">
+
+            <strong>8</strong>
+
+            <span>Lake Coins</span>
+
           </div>
 
-          <div class="procedure-content">
+          <div class="vitality-beneficio">
 
-            <p class="procedure-number">
-              01
-            </p>
+            <strong>6 meses</strong>
 
-            <h3>
-              Nome do procedimento
-            </h3>
-
-            <p>
-              Breve descrição do procedimento e da experiência
-              proporcionada pelo Lake Spa.
-            </p>
-
-            <div class="procedure-info">
-
-              <span>
-                Duração
-              </span>
-
-              <strong>
-                A definir
-              </strong>
-
-            </div>
-
-            <div class="procedure-info">
-
-              <span>
-                Valor
-              </span>
-
-              <strong>
-                A definir
-              </strong>
-
-            </div>
-
-            <a
-              class="text-link procedure-link"
-              href="https://lakespaselect.com/"
-            >
-              Conhecer e reservar
-              <span aria-hidden="true">→</span>
-            </a>
+            <span>De validade</span>
 
           </div>
 
-        </article>
+          <div class="vitality-beneficio">
 
+            <strong>R$ 1.500</strong>
 
-        <!-- PROCEDIMENTO 02 -->
-
-        <article class="procedure-card">
-
-          <div class="procedure-photo procedure-photo-two">
-            <span>FOTO</span>
-          </div>
-
-          <div class="procedure-content">
-
-            <p class="procedure-number">
-              02
-            </p>
-
-            <h3>
-              Nome do procedimento
-            </h3>
-
-            <p>
-              Breve descrição do procedimento e da experiência
-              proporcionada pelo Lake Spa.
-            </p>
-
-            <div class="procedure-info">
-
-              <span>
-                Duração
-              </span>
-
-              <strong>
-                A definir
-              </strong>
-
-            </div>
-
-            <div class="procedure-info">
-
-              <span>
-                Valor
-              </span>
-
-              <strong>
-                A definir
-              </strong>
-
-            </div>
-
-            <a
-              class="text-link procedure-link"
-              href="https://lakespaselect.com/"
-            >
-              Conhecer e reservar
-              <span aria-hidden="true">→</span>
-            </a>
+            <span>Investimento</span>
 
           </div>
 
-        </article>
+        </div>
 
+        <a
+          class="button button-light massage-cta"
+          href="https://wa.me/553187996633?text=Olá!%20Gostaria%20de%20conhecer%20o%20Lake%20Vitality."
+          target="_blank"
+          rel="noopener noreferrer">
 
-        <!-- PROCEDIMENTO 03 -->
+          Conheça o Lake Vitality
+          <span aria-hidden="true">↗</span>
 
-        <article class="procedure-card">
-
-          <div class="procedure-photo procedure-photo-three">
-            <span>FOTO</span>
-          </div>
-
-          <div class="procedure-content">
-
-            <p class="procedure-number">
-              03
-            </p>
-
-            <h3>
-              Nome do procedimento
-            </h3>
-
-            <p>
-              Breve descrição do procedimento e da experiência
-              proporcionada pelo Lake Spa.
-            </p>
-
-            <div class="procedure-info">
-
-              <span>
-                Duração
-              </span>
-
-              <strong>
-                A definir
-              </strong>
-
-            </div>
-
-            <div class="procedure-info">
-
-              <span>
-                Valor
-              </span>
-
-              <strong>
-                A definir
-              </strong>
-
-            </div>
-
-            <a
-              class="text-link procedure-link"
-              href="https://lakespaselect.com/"
-            >
-              Conhecer e reservar
-              <span aria-hidden="true">→</span>
-            </a>
-
-          </div>
-
-        </article>
-
+        </a>
 
       </div>
 
     </section>
 
 
-    <!-- CTA SELECT -->
+    <!-- ================================= -->
+    <!-- 04 - SAÚDE INTEGRADA              -->
+    <!-- ================================= -->
+
+    <section class="saude-integrada-section"
+             id="saude-integrada">
+
+      <div class="saude-integrada-copy">
+
+        <h2>
+          Cuidado em sua forma
+          <em>mais completa.</em>
+        </h2>
+
+        <p>
+          Nosso programa de Saúde Integrada foi desenvolvido
+          para quem deseja dedicar um período ao cuidado
+          integral, com acompanhamento profissional
+          e experiências personalizadas.
+        </p>
+
+        <p>
+          Com duração de 3 a 15 dias, o programa reúne
+          diferentes especialidades em uma jornada
+          adaptada às necessidades de cada pessoa.
+        </p>
+
+        <ul class="saude-integrada-beneficios">
+
+          <li>Hospedagem</li>
+
+          <li>Alimentação balanceada</li>
+
+          <li>Acompanhamento nutricional</li>
+
+          <li>Exercícios personalizados</li>
+
+          <li>Apoio psicológico</li>
+
+          <li>Massagens terapêuticas</li>
+
+          <li>Cuidados estéticos</li>
+
+          <li>Terapias integrativas</li>
+
+        </ul>
+
+        <p class="saude-integrada-valor">
+
+          Diárias a partir de
+          <strong>R$ 1.200,00</strong>
+
+        </p>
+
+        <a
+          class="button button-blue massage-cta"
+          href="https://wa.me/553187996633?text=Olá!%20Gostaria%20de%20conhecer%20o%20programa%20de%20Saúde%20Integrada."
+          target="_blank"
+          rel="noopener noreferrer">
+
+          Conheça o programa
+          <span aria-hidden="true">↗</span>
+
+        </a>
+
+      </div>
+
+      <div class="saude-integrada-photo">
+
+        <img
+          src="assets/imagens/saude-integrada.jpg"
+          alt="Programa de Saúde Integrada do Lake Spa"
+          loading="lazy">
+
+      </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- 05 - VOUCHER PRESENTE             -->
+    <!-- ================================= -->
+
+    <section class="procedimentos-voucher"
+             id="voucher">
+
+      <div class="procedimentos-voucher-photo">
+
+        <img
+          src="assets/imagens/voucher-presente.jpg"
+          alt="Voucher presente Lake Spa"
+          loading="lazy">
+
+      </div>
+
+      <div class="procedimentos-voucher-copy">
+
+        <h2>
+          Presentear também
+          <em>é cuidar.</em>
+        </h2>
+
+        <p>
+          Surpreenda alguém especial com uma experiência
+          de relaxamento, cuidado e bem-estar.
+          Transforme qualquer um dos nossos procedimentos
+          em um voucher presente.
+        </p>
+
+        <p>
+          Disponível em formato físico ou digital,
+          com validade de 60 dias para agendamento
+          e utilização, conforme disponibilidade.
+        </p>
+
+        <a
+          class="button button-blue massage-cta"
+          href="https://wa.me/553187996633?text=Olá!%20Gostaria%20de%20adquirir%20um%20voucher%20presente."
+          target="_blank"
+          rel="noopener noreferrer">
+
+          Presentear alguém
+          <span aria-hidden="true">↗</span>
+
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- 06 - ETIQUETA DO SPA              -->
+    <!-- ================================= -->
+
+    <section class="procedimentos-faq"
+             id="informacoes">
+
+      <div class="procedimentos-faq-heading">
+
+        <h2>
+          Antes do seu momento.
+        </h2>
+
+        <p>
+          Algumas informações importantes para que
+          sua experiência seja ainda mais tranquila.
+        </p>
+
+      </div>
+
+      <div class="procedimentos-faq-list">
+
+
+        <details class="procedimentos-faq-item">
+
+          <summary>
+            Preciso estar hospedado para realizar um procedimento?
+          </summary>
+
+          <div class="procedimentos-faq-resposta">
+
+            <p>
+              Não. O Lake Spa está localizado dentro do
+              hotel eSuites, em Lagoa Santa, mas nossos
+              procedimentos também estão disponíveis
+              para clientes que não estão hospedados.
+            </p>
+
+          </div>
+
+        </details>
+
+
+        <details class="procedimentos-faq-item">
+
+          <summary>
+            Preciso realizar um agendamento?
+          </summary>
+
+          <div class="procedimentos-faq-resposta">
+
+            <p>
+              Sim. Trabalhamos mediante agendamento prévio
+              para garantir a disponibilidade da equipe
+              e a preparação adequada da sua experiência.
+            </p>
+
+          </div>
+
+        </details>
+
+
+        <details class="procedimentos-faq-item">
+
+          <summary>
+            Qual é o horário de funcionamento?
+          </summary>
+
+          <div class="procedimentos-faq-resposta">
+
+            <p>
+              Segunda e quarta-feira: das 9h às 18h.
+            </p>
+
+            <p>
+              Terça, quinta, sexta-feira e sábado:
+              das 9h às 21h.
+            </p>
+
+            <p>
+              Domingo: fechado, conforme o menu vigente.
+              Consulte nossa equipe sobre datas especiais.
+            </p>
+
+          </div>
+
+        </details>
+
+
+        <details class="procedimentos-faq-item">
+
+          <summary>
+            Quais são as formas de pagamento?
+          </summary>
+
+          <div class="procedimentos-faq-resposta">
+
+            <p>
+              Aceitamos Pix, dinheiro, cartão de crédito
+              e débito. Para confirmação da reserva,
+              poderá ser solicitado pagamento antecipado.
+            </p>
+
+            <p>
+              Consulte nossa equipe sobre as condições
+              de parcelamento de cada experiência.
+            </p>
+
+          </div>
+
+        </details>
+
+
+        <details class="procedimentos-faq-item">
+
+          <summary>
+            Existe tolerância para atrasos?
+          </summary>
+
+          <div class="procedimentos-faq-resposta">
+
+            <p>
+              Possuímos uma tolerância de 10 minutos.
+              Atrasos poderão comprometer o tempo
+              disponível para a realização do procedimento.
+            </p>
+
+          </div>
+
+        </details>
+
+
+        <details class="procedimentos-faq-item">
+
+          <summary>
+            Gestantes podem realizar massagens?
+          </summary>
+
+          <div class="procedimentos-faq-resposta">
+
+            <p>
+              Possuímos protocolos especialmente
+              desenvolvidos para gestantes.
+              Entre em contato com nossa equipe para
+              verificar as condições de atendimento,
+              o período gestacional indicado e a
+              necessidade de autorização médica.
+            </p>
+
+          </div>
+
+        </details>
+
+
+        <details class="procedimentos-faq-item">
+
+          <summary>
+            Tenho uma condição de saúde. Posso realizar os procedimentos?
+          </summary>
+
+          <div class="procedimentos-faq-resposta">
+
+            <p>
+              Informe previamente nossa equipe sobre
+              condições de saúde, alergias, dores,
+              cirurgias recentes ou outras informações
+              relevantes para a avaliação do procedimento.
+            </p>
+
+          </div>
+
+        </details>
+
+
+        <details class="procedimentos-faq-item">
+
+          <summary>
+            Posso escolher o profissional que realizará meu atendimento?
+          </summary>
+
+          <div class="procedimentos-faq-resposta">
+
+            <p>
+              Caso possua preferência por atendimento
+              feminino ou masculino, informe nossa
+              equipe no momento do agendamento,
+              para verificarmos a disponibilidade.
+            </p>
+
+          </div>
+
+        </details>
+
+
+        <details class="procedimentos-faq-item">
+
+          <summary>
+            O Lake Spa realiza atendimentos para grupos?
+          </summary>
+
+          <div class="procedimentos-faq-resposta">
+
+            <p>
+              Sim. Possuímos experiências especiais
+              para eventos e grupos a partir de
+              10 pessoas, mediante reserva com
+              antecedência mínima de 15 dias.
+            </p>
+
+            <p>
+              Consulte nossa equipe para receber
+              uma proposta personalizada.
+            </p>
+
+          </div>
+
+        </details>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- 07 - LAKE SPA SELECT              -->
+    <!-- ================================= -->
 
     <section class="select-cta">
-
-      <p class="eyebrow">
-        LAKE SPA SELECT
-      </p>
 
       <h2>
         Seu momento começa aqui.
       </h2>
 
       <p>
-        Escolha sua experiência, confira os detalhes e faça sua reserva
-        diretamente pelo Lake Spa Select.
+        Escolha sua experiência e permita-se viver
+        momentos de cuidado, tranquilidade e bem-estar.
       </p>
 
       <a
-        class="button button-light"
+        class="button button-light massage-cta"
         href="https://lakespaselect.com/"
-      >
-        Ver experiências
+        target="_blank"
+        rel="noopener noreferrer">
+
+        Agende seu momento
         <span aria-hidden="true">↗</span>
+
       </a>
 
     </section>
@@ -380,85 +846,139 @@
   </main>
 
 
-  <!-- RODAPÉ -->
+  <!-- ================================= -->
+  <!-- RODAPÉ                            -->
+  <!-- ================================= -->
 
   <footer class="site-footer" id="contato">
-  <div class="footer-main">
 
-    <div class="footer-intro">
-      <a class="brand footer-brand" href="index.html">
-        <span class="brand-name">LAKE SPA</span>
-        <span class="brand-caption">BEM-ESTAR E CUIDADO</span>
+    <div class="footer-main">
+
+      <div class="footer-intro">
+
+        <a class="brand footer-brand"
+           href="index.html">
+
+          <span class="brand-name">
+            LAKE SPA
+          </span>
+
+          <span class="brand-caption">
+            BEM-ESTAR E CUIDADO
+          </span>
+
+        </a>
+
+        <p>Um pedacinho do céu</p>
+
+      </div>
+
+
+      <div class="footer-navigation">
+
+        <span class="footer-title">
+          NAVEGAÇÃO
+        </span>
+
+        <a href="index.html">Home</a>
+
+        <a href="grasi.html">
+          Conheça Grasiela Dias
+        </a>
+
+        <a href="procedimentos.html">
+          Procedimentos
+        </a>
+
+        <a href="planos.html">
+          Seja um Franqueado
+        </a>
+
+        <a href="index.html#voucher">
+          Voucher presente
+        </a>
+
+      </div>
+
+
+      <div class="footer-booking">
+
+        <span class="footer-title">
+          SEU MOMENTO
+        </span>
+
+        <a
+          href="https://lakespaselect.com/"
+          target="_blank"
+          rel="noopener noreferrer">
+
+          Agende seu momento
+          <span aria-hidden="true">↗</span>
+
+        </a>
+
+        <span class="footer-title footer-social-title">
+          ACOMPANHE E FALE CONOSCO
+        </span>
+
+        <a
+          href="https://www.instagram.com/lakespalagoasanta/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram do Lake Spa">
+
+          Instagram
+          <span aria-hidden="true">↗</span>
+
+        </a>
+
+        <a
+          href="https://wa.me/553187996633"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="WhatsApp do Lake Spa">
+
+          WhatsApp
+          <span aria-hidden="true">↗</span>
+
+        </a>
+
+        <span class="footer-title footer-address-title">
+          ENDEREÇO
+        </span>
+
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=Lake+Spa+Lagoa+Santa"
+          target="_blank"
+          rel="noopener noreferrer">
+
+          Ver localização ↗
+
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+      <span>
+        © <span data-current-year></span> Lake Spa
+      </span>
+
+      <a href="#inicio">
+        VOLTAR AO TOPO ↑
       </a>
-      <p>Um pedacinho do céu</p>
+
+      <span class="footer-credit">
+        Desenvolvido por <strong>Aeska Santos</strong>
+      </span>
+
     </div>
 
-    <div class="footer-navigation">
-      <span class="footer-title">NAVEGAÇÃO</span>
-      <a href="index.html">Home</a>
-      <a href="grasi.html">Conheça Grasiela Dias</a>
-      <a href="procedimentos.html">Procedimentos</a>
-      <a href="planos.html">Seja um Franqueado</a>
-      <a href="index.html#voucher">Voucher presente</a>
-    </div>
-
-
-<div class="footer-booking">
-  
-  <span class="footer-title">SEU MOMENTO</span>
-
-  <a href="https://lakespaselect.com/" target="_blank" rel="noopener noreferrer">
-    Agende seu momento <span aria-hidden="true">↗</span>
-  </a>
-
-  <span class="footer-title footer-social-title">ACOMPANHE E FALE CONOSCO</span>
-
-  <a
-    href="https://www.instagram.com/lakespalagoasanta/"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Instagram do Lake Spa"
-  >
-    Instagram <span aria-hidden="true">↗</span>
-  </a>
-
-  <a
-    href="https://wa.me/553187996633"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="WhatsApp do Lake Spa"
-  >
-    WhatsApp <span aria-hidden="true">↗</span>
-  </a>
-
-  <span class="footer-title footer-address-title">ENDEREÇO</span>
-
-<a
-  href="https://www.google.com/maps/search/?api=1&query=Lake+Spa+Lagoa+Santa"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  Ver localização ↗
-</a>
-
-</div>
-
-
-  </div>
-
-  <div class="footer-bottom">
-    <span>© <span data-current-year></span> Lake Spa</span>
-  
-    <a href="#inicio">VOLTAR AO TOPO ↑</a>
-
-    
-<span class="footer-credit">
-  Desenvolvido por <strong>Aeska Santos</strong>
-</span>
-
-  </div>
-</footer>
-
+  </footer>
 
 </body>
+
 </html>
