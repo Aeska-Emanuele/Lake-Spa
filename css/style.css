@@ -2703,7 +2703,7 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
   grid-template-columns: 1fr;
   min-height: 400px;
   padding: 60px 32px;
-  background-image: url("../assets/imagens/procedimentos-desktop.jpg");
+  background-image: url("../assets/imagens/foto-capa-procedimentos.jpg");
   background-position: center;
 }
 
@@ -3553,7 +3553,7 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
   grid-template-columns: 1fr;
   min-height: 350px;
   padding: 45px 24px;
-  background-image: url("../assets/imagens/procedimentos-mobile.jpg");
+  background-image: url("../assets/imagens/foto-capa-procedimentos.jpg");
   background-position: center;
   background-attachment: scroll;
 }

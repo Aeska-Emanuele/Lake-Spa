@@ -43,7 +43,7 @@
       nome: "Day Spa + Vitalidade",
       duracao: "8 horas",
       valor: "R$ 1.430,00",
-      imagem: "day-spa-vitalidade.jpg",
+      imagem: "dayspa+vitalidade.jpg",
       descricao: "Nossa experiência mais completa de cuidado e bem-estar. Inclui escalda-pés, esfoliação e hidratação corporal, massagem com pedras quentes, banho de imersão com cromoterapia, massagem craniana, drenagem facial e corporal, argiloterapia facial e pausas para alimentação."
     },
 
@@ -61,7 +61,7 @@
       nome: "Day Spa + Autocuidado",
       duracao: "6 horas",
       valor: "R$ 1.089,00",
-      imagem: "day-spa-autocuidado.jpg",
+      imagem: "DaySpa+Autocuidado-6h.jpg",
       descricao: "Uma jornada de autocuidado com escalda-pés, esfoliação e hidratação corporal, massagem com pedras quentes, banho de imersão, massagem craniana, limpeza de pele, drenagem facial e pausa para alimentação."
     },
 
@@ -70,7 +70,7 @@
       nome: "Day Spa + Relaxamento",
       duracao: "4 horas",
       valor: "R$ 860,00",
-      imagem: "day-spa-relaxamento.jpg",
+      imagem: "DaySpa+Relaxamento-4h.jpg",
       descricao: "Quatro horas dedicadas ao seu bem-estar, com escalda-pés, massagem relaxante corporal, banho de imersão, massagem craniana e argiloterapia facial."
     },
 
@@ -100,7 +100,7 @@
       nome: "Massagem Craniana",
       duracao: "45 minutos",
       valor: "R$ 220,00",
-      imagem: "massagem-craniana.jpg",
+      imagem: "Massagem-Craniana.jpg",
       descricao: "Massagem com foco no couro cabeludo, face, pescoço e ombros, dedicada ao relaxamento e ao alívio das tensões acumuladas."
     },
 
@@ -127,7 +127,7 @@
       nome: "Deep Tissue",
       duracao: "1 hora",
       valor: "R$ 264,00",
-      imagem: "deep-tissue.jpg",
+      imagem: "Deep-Tissue.jpg",
       descricao: "Massagem de intensidade mais profunda, direcionada às tensões musculares. Especialmente indicada para quem busca um trabalho muscular mais intenso, conforme avaliação profissional."
     },
 
@@ -145,7 +145,7 @@
       nome: "Cromoterapia",
       duracao: "30 minutos",
       valor: "R$ 132,00",
-      imagem: "cromoterapia.jpg",
+      imagem: "Cromoterapia.jpg",
       descricao: "Uma experiência complementar que utiliza luzes coloridas e cristais em um ambiente preparado para proporcionar tranquilidade e relaxamento."
     },
 
@@ -163,7 +163,7 @@
       nome: "Massagem Vitalidade",
       duracao: "1h40min",
       valor: "R$ 495,00",
-      imagem: "massagem-vitalidade.jpg",
+      imagem: "Massagem-da-Vitalidade.jpg",
       descricao: "Protocolo desenvolvido por Grasiela Dias que combina massagem relaxante, eletroterapia e técnicas personalizadas conforme as necessidades de cada cliente."
     },
 
@@ -172,7 +172,7 @@
       nome: "Aplicação de Tape",
       duracao: "A partir de 30 minutos",
       valor: "R$ 70,00",
-      imagem: "aplicacao-tape.jpg",
+      imagem: "Tape.jpg",
       descricao: "Aplicação personalizada de bandagens elásticas para oferecer suporte muscular e articular, conforme avaliação profissional."
     },
 
@@ -214,7 +214,7 @@
       nome: "Day Spa + Vitalidade Casal",
       duracao: "8 horas",
       valor: "R$ 2.760,00",
-      imagem: "vitalidade-casal.jpg",
+      imagem: ".jpg",
       descricao: "Nossa experiência mais completa para compartilhar momentos de relaxamento, massagens, banho de imersão, cuidados corporais e faciais e pausas para alimentação."
     },
 
@@ -241,7 +241,7 @@
       nome: "Day Relax Casal",
       duracao: "1 dia",
       valor: "A partir de R$ 1.950,00",
-      imagem: "day-relax-casal.jpg",
+      imagem: "Day-Relax-Casal2.jpg",
       descricao: "Uma experiência de hospedagem e bem-estar a dois, com café da manhã, massagens, escalda-pés, banho de imersão e argiloterapia facial. Consulte a tarifa para a data desejada."
     },
 
@@ -250,7 +250,7 @@
       nome: "Massagem com Pedras Quentes Casal",
       duracao: "1 hora",
       valor: "R$ 539,00",
-      imagem: "pedras-quentes-casal.jpg",
+      imagem: "Massagem-Relaxante-com-Pedras-Quentes-Casal.jpg",
       descricao: "Compartilhem uma experiência de relaxamento corporal, complementada pelo calor das pedras quentes."
     },
 
@@ -259,7 +259,7 @@
       nome: "Massagem Relaxante Casal",
       duracao: "50 minutos",
       valor: "R$ 495,00",
-      imagem: "relaxante-casal.jpg",
+      imagem: "Massagem-Relaxante·Casal.jpg",
       descricao: "Um momento de conexão e tranquilidade, com massagens relaxantes em uma experiência preparada especialmente para duas pessoas."
     },
 
@@ -268,7 +268,7 @@
       nome: "Lake Massagem Casal",
       duracao: "1h20min",
       valor: "R$ 649,00",
-      imagem: "lake-massagem-casal.jpg",
+      imagem: "Lake-Massagem·Casal.jpg",
       descricao: "Escalda-pés seguido de massagem relaxante corporal, com movimentos suaves e técnicas de alongamento, em uma experiência compartilhada."
     },
 
@@ -286,7 +286,7 @@
       nome: "Massagem Relaxante com Banho de Imersão Casal",
       duracao: "1h20min",
       valor: "R$ 700,00",
-      imagem: "imersao-casal.jpg",
+      imagem: "Massagem-Relaxante-com-Banho-deImersão·Casal.jpg",
       descricao: "Desfrutem de 50 minutos de massagem relaxante, seguidos de um banho de imersão com espuma, óleos essenciais e cromoterapia."
     },
 
@@ -297,7 +297,7 @@
       nome: "Ritual Príncipe & Princesa",
       duracao: "1 hora",
       valor: "R$ 275,00",
-      imagem: "ritual-infantil.jpg",
+      imagem: "Ritual-Príncipe-&-Princesa.jpg",
       descricao: "Uma experiência para crianças de 2 a 14 anos, com massagem suave e banho de imersão com espuma e luzes."
     },
 
@@ -306,7 +306,7 @@
       nome: "Massagem Infantil",
       duracao: "30 minutos",
       valor: "R$ 165,00",
-      imagem: "massagem-infantil.jpg",
+      imagem: "Massagem-Infantil.jpg",
       descricao: "Uma massagem suave e delicada, preparada especialmente para proporcionar conforto e relaxamento às crianças."
     },
 
@@ -315,7 +315,7 @@
       nome: "Massagem Futura Mamãe",
       duracao: "1 hora",
       valor: "R$ 275,00",
-      imagem: "massagem-gestante.jpg",
+      imagem: "Massagem-Futura-Mamãe.jpg",
       descricao: "Protocolo com movimentos suaves e técnicas adaptadas à gestação. Consulte nossa equipe sobre o período gestacional indicado e as condições para atendimento."
     },
 
@@ -326,7 +326,7 @@
       nome: "Drenagem Linfática Corporal",
       duracao: "1 hora",
       valor: "R$ 242,00",
-      imagem: "drenagem-linfatica.jpg",
+      imagem: "Drenagem-Linfática-Corporal.jpg",
       descricao: "Técnica de massagem suave que estimula o fluxo linfático e pode auxiliar na redução de determinados tipos de inchaço."
     },
 
@@ -353,7 +353,7 @@
       nome: "Limpeza de Pele",
       duracao: "1h30min a 2h",
       valor: "R$ 275,00",
-      imagem: "limpeza-de-pele.jpg",
+      imagem: "Limpeza-de-Pele.jpg",
       descricao: "Protocolo com higienização, esfoliação, extração de impurezas, tonificação e hidratação, adaptado às características da pele."
     },
 
@@ -362,7 +362,7 @@
       nome: "Argiloterapia Facial",
       duracao: "50 minutos",
       valor: "R$ 242,00",
-      imagem: "argiloterapia.jpg",
+      imagem: "Argiloterapia-Facial.jpg",
       descricao: "Cuidado facial sem extração, com argilas e ativos selecionados conforme as necessidades individuais da pele."
     },
 
@@ -371,7 +371,7 @@
       nome: "Esfoliação + Hidratação Corporal",
       duracao: "1 hora",
       valor: "R$ 275,00",
-      imagem: "esfoliacao-corporal.jpg",
+      imagem: "Esfoliação+Hidratação-Corporal.jpg",
       descricao: "Uma combinação de esfoliação para remoção de células mortas e hidratação corporal, proporcionando uma sensação de maciez e renovação."
     },
 
