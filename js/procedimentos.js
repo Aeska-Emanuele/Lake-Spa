@@ -44,6 +44,7 @@
       duracao: "8 horas",
       valor: "R$ 1.430,00",
       imagem: "dayspa+vitalidade.jpg",
+      link: "https://lakespaselect.com/experiencia-vinho-and-relax-pre-carnaval",
       descricao: "Nossa experiência mais completa de cuidado e bem-estar. Inclui escalda-pés, esfoliação e hidratação corporal, massagem com pedras quentes, banho de imersão com cromoterapia, massagem craniana, drenagem facial e corporal, argiloterapia facial e pausas para alimentação."
     },
 
@@ -53,6 +54,7 @@
       duracao: "1 dia",
       valor: "A partir de R$ 1.300,00",
       imagem: "day-relax.jpg",
+      link: "https://lakespaselect.com/momento-deguste",
       descricao: "Uma experiência com hospedagem no hotel eSuites, café da manhã, escalda-pés, massagem craniana, massagem relaxante, banho de imersão com cromoterapia e argiloterapia facial. Sujeito à disponibilidade de hospedagem."
     },
 
@@ -62,6 +64,7 @@
       duracao: "6 horas",
       valor: "R$ 1.089,00",
       imagem: "DaySpa+Autocuidado-6h.jpg",
+      link: "https://lakespaselect.com/experiencia-refugio-express",
       descricao: "Uma jornada de autocuidado com escalda-pés, esfoliação e hidratação corporal, massagem com pedras quentes, banho de imersão, massagem craniana, limpeza de pele, drenagem facial e pausa para alimentação."
     },
 
@@ -71,11 +74,11 @@
       duracao: "4 horas",
       valor: "R$ 860,00",
       imagem: "DaySpa+Relaxamento-4h.jpg",
+      link: "https://lakespaselect.com/experiencia-weekend-connection-premium",
       descricao: "Quatro horas dedicadas ao seu bem-estar, com escalda-pés, massagem relaxante corporal, banho de imersão, massagem craniana e argiloterapia facial."
     },
 
 // RELAXAMENTO
-
 
     {
       categoria: "relaxamento",
@@ -83,6 +86,7 @@
       duracao: "1h20min",
       valor: "R$ 374,00",
       imagem: "relaxante-imersao.jpg",
+      link: "",
       descricao: "Uma combinação de massagem relaxante e banho de imersão preparado com sais, espuma e óleos essenciais, proporcionando uma experiência sensorial de cuidado."
     },
 
