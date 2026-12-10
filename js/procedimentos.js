@@ -86,7 +86,7 @@
       duracao: "1h20min",
       valor: "R$ 374,00",
       imagem: "relaxante-imersao.jpg",
-      link: "",
+      link: "https://lakespaselect.com/experiencia-ritual-de-equilibrio-and-luz",
       descricao: "Uma combinação de massagem relaxante e banho de imersão preparado com sais, espuma e óleos essenciais, proporcionando uma experiência sensorial de cuidado."
     },
 
@@ -96,6 +96,7 @@
       duracao: "1h20min",
       valor: "R$ 350,00",
       imagem: "lake-massagem.jpg",
+      link:"https://lakespaselect.com/experiencia-janeiro-reset-total",
       descricao: "Uma experiência que começa com escalda-pés, seguida de massagem relaxante em todo o corpo, associada a técnicas de alongamento."
     },
 
@@ -105,6 +106,7 @@
       duracao: "45 minutos",
       valor: "R$ 220,00",
       imagem: "Massagem-Craniana.jpg",
+      link:"https://lakespaselect.com/massagem-craniana",
       descricao: "Massagem com foco no couro cabeludo, face, pescoço e ombros, dedicada ao relaxamento e ao alívio das tensões acumuladas."
     },
 
@@ -114,6 +116,7 @@
       duracao: "1 hora",
       valor: "R$ 275,00",
       imagem: "pedras-quentes.jpg",
+      link:"https://lakespaselect.com/massagem-relaxante-com-pedras-quentes",
       descricao: "Uma combinação de técnicas de massagem corporal com o calor das pedras, favorecendo o relaxamento muscular e proporcionando uma agradável sensação de conforto."
     },
 
@@ -123,6 +126,7 @@
       duracao: "50 minutos",
       valor: "R$ 240,00",
       imagem: "massagem-relaxante.jpg",
+      link:"https://lakespaselect.com/massagem-relaxante",
       descricao: "Movimentos suaves e técnicas de massagem corporal voltados ao relaxamento e ao alívio das tensões do dia a dia."
     },
 
@@ -132,6 +136,7 @@
       duracao: "1 hora",
       valor: "R$ 264,00",
       imagem: "Deep-Tissue.jpg",
+      link:"https://lakespaselect.com/deep-tissue",
       descricao: "Massagem de intensidade mais profunda, direcionada às tensões musculares. Especialmente indicada para quem busca um trabalho muscular mais intenso, conforme avaliação profissional."
     },
 
@@ -139,8 +144,9 @@
       categoria: "relaxamento",
       nome: "Escalda-pés",
       duracao: "30 minutos",
-      valor: "R$ 176,00",
+      valor: "R$ 185,00",
       imagem: "escalda-pes.jpg",
+      link:"https://lakespaselect.com/escalda-pes",
       descricao: "Imersão dos pés em água aquecida, com sais, ervas e aromaterapia, finalizada com uma relaxante massagem podal."
     },
 
@@ -148,8 +154,9 @@
       categoria: "relaxamento",
       nome: "Cromoterapia",
       duracao: "30 minutos",
-      valor: "R$ 132,00",
+      valor: "R$ 139,00",
       imagem: "Cromoterapia.jpg",
+      link:"https://lakespaselect.com/cromoterapia",
       descricao: "Uma experiência complementar que utiliza luzes coloridas e cristais em um ambiente preparado para proporcionar tranquilidade e relaxamento."
     },
 
@@ -157,8 +164,9 @@
       categoria: "relaxamento",
       nome: "Massagem Deguste",
       duracao: "30 minutos",
-      valor: "R$ 176,00",
+      valor: "R$ 185,00",
       imagem: "massagem-deguste.jpg",
+      link:"https://lakespaselect.com/massagem-deguste",
       descricao: "Uma pausa de cuidado com foco nas costas, ombros e pescoço, ideal para quem dispõe de pouco tempo."
     },
 
@@ -166,8 +174,9 @@
       categoria: "relaxamento",
       nome: "Massagem Vitalidade",
       duracao: "1h40min",
-      valor: "R$ 495,00",
+      valor: "R$ 520,00",
       imagem: "Massagem-da-Vitalidade.jpg",
+      link:"https://lakespaselect.com/massagem-da-vitalidade",
       descricao: "Protocolo desenvolvido por Grasiela Dias que combina massagem relaxante, eletroterapia e técnicas personalizadas conforme as necessidades de cada cliente."
     },
 
@@ -175,20 +184,21 @@
       categoria: "relaxamento",
       nome: "Aplicação de Tape",
       duracao: "A partir de 30 minutos",
-      valor: "R$ 70,00",
+      valor: "R$ 74,00",
       imagem: "Tape.jpg",
+      link:"https://lakespaselect.com/aplicacao-de-tape",
       descricao: "Aplicação personalizada de bandagens elásticas para oferecer suporte muscular e articular, conforme avaliação profissional."
     },
 
  // BANHOS TERAPÊUTICOS
    
-
     {
       categoria: "banhos",
       nome: "Vinhoterapia",
       duracao: "2 horas",
-      valor: "R$ 550,00",
+      valor: "R$ 578,00",
       imagem: "vinhoterapia.jpg",
+      link:"https://lakespaselect.com/vinhoterapia-",
       descricao: "Um ritual com esfoliação corporal, hidratação com óleo vegetal, massagem relaxante e banho de imersão com cromoterapia, acompanhado de vinho, uvas e chocolate."
     },
 
@@ -196,8 +206,9 @@
       categoria: "banhos",
       nome: "Banho Cleópatra",
       duracao: "2 horas",
-      valor: "R$ 540,00",
+      valor: "R$ 567,00",
       imagem: "banho-cleopatra.jpg",
+      link:"https://lakespaselect.com/banho-cleopatra",
       descricao: "Inspirado nos rituais de beleza de Cleópatra, combina esfoliação, hidratação corporal, massagem relaxante e banho de imersão com leite e pétalas de rosas."
     },
 
@@ -205,14 +216,14 @@
       categoria: "banhos",
       nome: "Banhos Naturais",
       duracao: "30 minutos",
-      valor: "R$ 165,00",
+      valor: "R$ 174,00",
       imagem: "banhos-naturais.jpg",
+      link:"https://lakespaselect.com/banhos-naturais",
       descricao: "Banho de imersão com água aquecida, essências e cromoterapia, ideal para complementar sua experiência de relaxamento."
     },
 
 // EXPERIÊNCIAS PARA CASAL
    
-
     {
       categoria: "casal",
       nome: "Day Spa + Vitalidade Casal",
@@ -244,8 +255,9 @@
       categoria: "casal",
       nome: "Day Relax Casal",
       duracao: "1 dia",
-      valor: "A partir de R$ 1.950,00",
+      valor: "A partir de R$ 2.048,00",
       imagem: "Day-Relax-Casal2.jpg",
+      link:"https://lakespaselect.com/day-relax-casal-",
       descricao: "Uma experiência de hospedagem e bem-estar a dois, com café da manhã, massagens, escalda-pés, banho de imersão e argiloterapia facial. Consulte a tarifa para a data desejada."
     },
 
@@ -253,8 +265,9 @@
       categoria: "casal",
       nome: "Massagem com Pedras Quentes Casal",
       duracao: "1 hora",
-      valor: "R$ 539,00",
+      valor: "R$ 566,00",
       imagem: "Massagem-Relaxante-com-Pedras-Quentes-Casal.jpg",
+      link:"https://lakespaselect.com/massagem-relaxante-com-pedras-quente",
       descricao: "Compartilhem uma experiência de relaxamento corporal, complementada pelo calor das pedras quentes."
     },
 
@@ -271,8 +284,9 @@
       categoria: "casal",
       nome: "Lake Massagem Casal",
       duracao: "1h20min",
-      valor: "R$ 649,00",
+      valor: "R$ 682,00",
       imagem: "Lake-Massagem·Casal.jpg",
+      link:"https://lakespaselect.com/lake-massagem-casal",
       descricao: "Escalda-pés seguido de massagem relaxante corporal, com movimentos suaves e técnicas de alongamento, em uma experiência compartilhada."
     },
 
@@ -280,8 +294,9 @@
       categoria: "casal",
       nome: "Vinhoterapia Casal",
       duracao: "2 horas",
-      valor: "R$ 1.078,00",
+      valor: "R$ 1.132,00",
       imagem: "vinhoterapia-casal.jpg",
+      link:"https://lakespaselect.com/vinhoterapia-casal",
       descricao: "Uma experiência sensorial a dois com esfoliação, hidratação, massagem relaxante e banho de imersão com blend de vinho, acompanhado de vinho, uvas e chocolate."
     },
 
@@ -525,7 +540,7 @@
 
           <a
             class="button button-blue massage-cta"
-            href="${linkWhatsApp}"
+            href=""
             target="_blank"
             rel="noopener noreferrer">
 
