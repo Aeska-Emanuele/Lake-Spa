@@ -42,7 +42,7 @@
       categoria: "day-spa",
       nome: "Day Spa + Vitalidade",
       duracao: "8 horas",
-      valor: "R$ 1.430,00",
+      valor: "R$ 1.502,00",
       imagem: "dayspa+vitalidade.jpg",
       link: "https://lakespaselect.com/experiencia-vinho-and-relax-pre-carnaval",
       descricao: "Nossa experiência mais completa de cuidado e bem-estar. Inclui escalda-pés, esfoliação e hidratação corporal, massagem com pedras quentes, banho de imersão com cromoterapia, massagem craniana, drenagem facial e corporal, argiloterapia facial e pausas para alimentação."
@@ -52,7 +52,7 @@
       categoria: "day-spa",
       nome: "Day Relax",
       duracao: "1 dia",
-      valor: "A partir de R$ 1.300,00",
+      valor: "A partir de R$ 1.365,00",
       imagem: "day-relax.jpg",
       link: "https://lakespaselect.com/momento-deguste",
       descricao: "Uma experiência com hospedagem no hotel eSuites, café da manhã, escalda-pés, massagem craniana, massagem relaxante, banho de imersão com cromoterapia e argiloterapia facial. Sujeito à disponibilidade de hospedagem."
@@ -62,7 +62,7 @@
       categoria: "day-spa",
       nome: "Day Spa + Autocuidado",
       duracao: "6 horas",
-      valor: "R$ 1.089,00",
+      valor: "R$ 1.144,00",
       imagem: "DaySpa+Autocuidado-6h.jpg",
       link: "https://lakespaselect.com/experiencia-refugio-express",
       descricao: "Uma jornada de autocuidado com escalda-pés, esfoliação e hidratação corporal, massagem com pedras quentes, banho de imersão, massagem craniana, limpeza de pele, drenagem facial e pausa para alimentação."
@@ -72,7 +72,7 @@
       categoria: "day-spa",
       nome: "Day Spa + Relaxamento",
       duracao: "4 horas",
-      valor: "R$ 860,00",
+      valor: "R$ 903,00",
       imagem: "DaySpa+Relaxamento-4h.jpg",
       link: "https://lakespaselect.com/experiencia-weekend-connection-premium",
       descricao: "Quatro horas dedicadas ao seu bem-estar, com escalda-pés, massagem relaxante corporal, banho de imersão, massagem craniana e argiloterapia facial."
@@ -84,7 +84,7 @@
       categoria: "relaxamento",
       nome: "Massagem Relaxante com Banho de Imersão",
       duracao: "1h20min",
-      valor: "R$ 374,00",
+      valor: "R$ 393,00",
       imagem: "relaxante-imersao.jpg",
       link: "https://lakespaselect.com/experiencia-ritual-de-equilibrio-and-luz",
       descricao: "Uma combinação de massagem relaxante e banho de imersão preparado com sais, espuma e óleos essenciais, proporcionando uma experiência sensorial de cuidado."
@@ -94,7 +94,7 @@
       categoria: "relaxamento",
       nome: "Lake Massagem",
       duracao: "1h20min",
-      valor: "R$ 350,00",
+      valor: "R$ 368,00",
       imagem: "lake-massagem.jpg",
       link:"https://lakespaselect.com/experiencia-janeiro-reset-total",
       descricao: "Uma experiência que começa com escalda-pés, seguida de massagem relaxante em todo o corpo, associada a técnicas de alongamento."
@@ -104,7 +104,7 @@
       categoria: "relaxamento",
       nome: "Massagem Craniana",
       duracao: "45 minutos",
-      valor: "R$ 220,00",
+      valor: "R$ 231,00",
       imagem: "Massagem-Craniana.jpg",
       link:"https://lakespaselect.com/massagem-craniana",
       descricao: "Massagem com foco no couro cabeludo, face, pescoço e ombros, dedicada ao relaxamento e ao alívio das tensões acumuladas."
@@ -114,7 +114,7 @@
       categoria: "relaxamento",
       nome: "Massagem Relaxante com Pedras Quentes",
       duracao: "1 hora",
-      valor: "R$ 275,00",
+      valor: "R$ 289,00",
       imagem: "pedras-quentes.jpg",
       link:"https://lakespaselect.com/massagem-relaxante-com-pedras-quentes",
       descricao: "Uma combinação de técnicas de massagem corporal com o calor das pedras, favorecendo o relaxamento muscular e proporcionando uma agradável sensação de conforto."
@@ -124,7 +124,7 @@
       categoria: "relaxamento",
       nome: "Massagem Relaxante",
       duracao: "50 minutos",
-      valor: "R$ 240,00",
+      valor: "R$ 252,00",
       imagem: "massagem-relaxante.jpg",
       link:"https://lakespaselect.com/massagem-relaxante",
       descricao: "Movimentos suaves e técnicas de massagem corporal voltados ao relaxamento e ao alívio das tensões do dia a dia."
@@ -134,7 +134,7 @@
       categoria: "relaxamento",
       nome: "Deep Tissue",
       duracao: "1 hora",
-      valor: "R$ 264,00",
+      valor: "R$ 278,00",
       imagem: "Deep-Tissue.jpg",
       link:"https://lakespaselect.com/deep-tissue",
       descricao: "Massagem de intensidade mais profunda, direcionada às tensões musculares. Especialmente indicada para quem busca um trabalho muscular mais intenso, conforme avaliação profissional."
@@ -304,7 +304,7 @@
       categoria: "casal",
       nome: "Massagem Relaxante com Banho de Imersão Casal",
       duracao: "1h20min",
-      valor: "R$ 700,00",
+      valor: "R$ 735,00",
       imagem: "Massagem-Relaxante-com-Banho-deImersão·Casal.jpg",
       descricao: "Desfrutem de 50 minutos de massagem relaxante, seguidos de um banho de imersão com espuma, óleos essenciais e cromoterapia."
     },
@@ -315,7 +315,8 @@
       categoria: "gestantes",
       nome: "Ritual Príncipe & Princesa",
       duracao: "1 hora",
-      valor: "R$ 275,00",
+      valor: "R$ 289,00",
+      link:"https://lakespaselect.com/ritual-principe-and-princesa",
       imagem: "Ritual-Príncipe-&-Princesa.jpg",
       descricao: "Uma experiência para crianças de 2 a 14 anos, com massagem suave e banho de imersão com espuma e luzes."
     },
@@ -324,8 +325,9 @@
       categoria: "gestantes",
       nome: "Massagem Infantil",
       duracao: "30 minutos",
-      valor: "R$ 165,00",
+      valor: "R$ 174,00",
       imagem: "Massagem-Infantil.jpg",
+      link:"https://lakespaselect.com/massagem-infantil",
       descricao: "Uma massagem suave e delicada, preparada especialmente para proporcionar conforto e relaxamento às crianças."
     },
 
@@ -333,8 +335,9 @@
       categoria: "gestantes",
       nome: "Massagem Futura Mamãe",
       duracao: "1 hora",
-      valor: "R$ 275,00",
+      valor: "R$ 289,00",
       imagem: "Massagem-Futura-Mamãe.jpg",
+      link:"https://lakespaselect.com/massagem-futura-mamae",
       descricao: "Protocolo com movimentos suaves e técnicas adaptadas à gestação. Consulte nossa equipe sobre o período gestacional indicado e as condições para atendimento."
     },
 
@@ -344,8 +347,9 @@
       categoria: "estetica",
       nome: "Drenagem Linfática Corporal",
       duracao: "1 hora",
-      valor: "R$ 242,00",
+      valor: "R$ 255,00",
       imagem: "Drenagem-Linfática-Corporal.jpg",
+      link:"https://lakespaselect.com/drenagem-linfatica-corporal",
       descricao: "Técnica de massagem suave que estimula o fluxo linfático e pode auxiliar na redução de determinados tipos de inchaço."
     },
 
@@ -353,8 +357,9 @@
       categoria: "estetica",
       nome: "Massagem Modeladora",
       duracao: "1 hora",
-      valor: "R$ 242,00",
+      valor: "R$ 255,00",
       imagem: "massagem-modeladora.jpg",
+      link:"https://lakespaselect.com/massagem-modeladora",
       descricao: "Técnica de massagem corporal com movimentos intensos, direcionada aos cuidados estéticos e ao contorno corporal."
     },
 
@@ -362,8 +367,9 @@
       categoria: "estetica",
       nome: "Ozonioterapia",
       duracao: "1 hora",
-      valor: "R$ 275,00",
+      valor: "R$ 289,00",
       imagem: "ozonioterapia.jpg",
+      link:"https://lakespaselect.com/ozonioterapia",
       descricao: "Procedimento realizado mediante avaliação profissional. Consulte nossa equipe sobre indicações, limitações e contraindicações."
     },
 
@@ -371,8 +377,9 @@
       categoria: "estetica",
       nome: "Limpeza de Pele",
       duracao: "1h30min a 2h",
-      valor: "R$ 275,00",
+      valor: "R$ 289,00",
       imagem: "Limpeza-de-Pele.jpg",
+      link:"https://lakespaselect.com/limpeza-de-pele",
       descricao: "Protocolo com higienização, esfoliação, extração de impurezas, tonificação e hidratação, adaptado às características da pele."
     },
 
@@ -380,8 +387,9 @@
       categoria: "estetica",
       nome: "Argiloterapia Facial",
       duracao: "50 minutos",
-      valor: "R$ 242,00",
+      valor: "R$ 255,00",
       imagem: "Argiloterapia-Facial.jpg",
+      link:"https://lakespaselect.com/argiloterapia-facial",
       descricao: "Cuidado facial sem extração, com argilas e ativos selecionados conforme as necessidades individuais da pele."
     },
 
@@ -389,8 +397,9 @@
       categoria: "estetica",
       nome: "Esfoliação + Hidratação Corporal",
       duracao: "1 hora",
-      valor: "R$ 275,00",
+      valor: "R$ 289,00",
       imagem: "Esfoliação+Hidratação-Corporal.jpg",
+      link:"https://lakespaselect.com/esfoliacao-hidratacao-corporal-",
       descricao: "Uma combinação de esfoliação para remoção de células mortas e hidratação corporal, proporcionando uma sensação de maciez e renovação."
     },
 
@@ -398,8 +407,9 @@
       categoria: "estetica",
       nome: "Lipocavitação + Modeladora Localizada",
       duracao: "1 hora",
-      valor: "R$ 275,00",
+      valor: "R$ 289,00",
       imagem: "lipocavitacao.jpg",
+      link:"https://lakespaselect.com/lipocavitacao-modeladora-localizada",
       descricao: "Protocolo estético que combina tecnologia de ultrassom e massagem modeladora localizada, mediante avaliação individual."
     },
 
@@ -407,8 +417,9 @@
       categoria: "estetica",
       nome: "Radiofrequência",
       duracao: "1h30min",
-      valor: "R$ 308,00",
+      valor: "R$ 324,00",
       imagem: "radiofrequencia.jpg",
+      link:"https://lakespaselect.com/radiofrequencia",
       descricao: "Protocolo que associa radiofrequência e drenagem linfática, direcionado aos cuidados com a textura e firmeza da pele."
     },
 
@@ -418,39 +429,13 @@
       categoria: "saude",
       nome: "Programa de Saúde Integrada",
       duracao: "3 a 15 dias",
-      valor: "Diária a partir de R$ 1.200,00",
+      valor: "Diária a partir de R$ 1.260,00",
       imagem: "saude-integrada.jpg",
+      link:"https://lakespaselect.com/saude-integrada",
       descricao: "Programa personalizado com hospedagem, alimentação balanceada, acompanhamento nutricional, exercícios orientados, apoio psicológico, massagens, terapias integrativas e cuidados estéticos."
     },
 
     // PACOTES E GRUPOS
-
-    {
-      categoria: "pacotes",
-      nome: "Eventos e Grupos — Experiência 1",
-      duracao: "1 hora",
-      valor: "R$ 199,00 por pessoa",
-      imagem: "eventos-grupos.jpg",
-      descricao: "Para grupos a partir de 10 pessoas. Massagem relaxante corporal com pedras quentes. Reserva com antecedência mínima de 15 dias."
-    },
-
-    {
-      categoria: "pacotes",
-      nome: "Eventos e Grupos — Experiência 2",
-      duracao: "50 minutos",
-      valor: "R$ 160,00 por pessoa",
-      imagem: "eventos-grupos.jpg",
-      descricao: "Para grupos a partir de 10 pessoas. Massagem Deguste, skincare facial e bônus de pedras quentes. Reserva com antecedência mínima de 15 dias."
-    },
-
-    {
-      categoria: "pacotes",
-      nome: "Eventos e Grupos — Experiência 3",
-      duracao: "30 minutos",
-      valor: "R$ 120,00 por pessoa",
-      imagem: "eventos-grupos.jpg",
-      descricao: "Para grupos a partir de 10 pessoas. Massagem Deguste com bônus de pedras quentes. Reserva com antecedência mínima de 15 dias."
-    },
 
     {
       categoria: "pacotes",
@@ -538,16 +523,16 @@
 
           </div>
 
-          <a
-            class="button button-blue massage-cta"
-            href=""
-            target="_blank"
-            rel="noopener noreferrer">
+<a
+  class="button button-blue massage-cta"
+  href="${escaparHTML(procedimento.link || linkWhatsApp)}"
+  target="_blank"
+  rel="noopener noreferrer">
 
-            Agendar experiência
-            <span aria-hidden="true">↗</span>
+  Agendar experiência
+  <span aria-hidden="true">↗</span>
 
-          </a>
+</a>
 
         </div>
 
