@@ -1341,7 +1341,20 @@ h2 em {
 }
 
 .footer-brand {
-  color: #fff;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: fit-content;
+}
+
+.footer-brand img {
+    display: block;
+    position: static;
+    height: auto;
+    margin: 0;
+    transform: none;
+    object-fit: contain;
 }
 
 .footer-brand .brand-name,
@@ -1350,9 +1363,9 @@ h2 em {
 }
 
 .footer-intro > p {
-  margin: 12px 0 0;
-  color: rgba(255, 255, 255, 0.78);
-  font-size: 12px;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 12px;
 }
 
 .footer-navigation,
@@ -1612,8 +1625,8 @@ h2 em {
 }
 
 #franquias .massage-cta {
-  min-width: 232px;
-  margin: 35px auto 80px;
+    min-width: 232px;
+    margin: 35px auto 0;
 }
 
 .procedure-content {
@@ -2440,6 +2453,61 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
   padding: 110px 24px 120px;
 }
 
+
+/* Conexões e parcerias - Grasi */
+
+.grasi-partners {
+  width: 100%;
+  background: transparent;
+}
+
+.partners-heading {
+  text-align: center;
+}
+
+.partners-heading .eyebrow {
+  color: var(--color-primary);
+}
+
+.partners-heading h2 {
+  color: var(--color-primary-dark);
+  font-weight: 400;
+  margin: 0;
+}
+
+.partners-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  width: min(var(--content-width), 100%);
+  margin: 0 auto;
+}
+
+.partner-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.partner-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: .75;
+  transition: filter .4s ease, opacity .4s ease;
+}
+
+.partner-logo:hover img {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+
+
+
 /* Planos corporativos */
 
 .corporativo-grid {
@@ -2478,10 +2546,20 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
   object-position: center;
 }
 
+.corporativo-banner-mobile {
+    display: none;
+}
+
 /* Diferenciais corporativos */
+
+.corporativo-cta{
+  background: #f7f9fa;
+color: var(--color-primary);
+}
 
 .corporativo-cta > p {
   max-width: 750px;
+  color: black;
 }
 
 .corporativo-diferenciais {
@@ -2506,12 +2584,19 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
   margin: 0 0 10px;
   font-family: var(--font-title);
   font-weight: 400;
+  color: var(--color-primary);
 }
 
 .corporativo-diferencial p {
   margin: 0;
   line-height: 1.8;
-  color: #fff;
+  color: var(--color-primary);
+
+.corporativo-cta > p:not(.eyebrow) {
+    color: var(--color-primary);
+    margin-bottom: 15px;
+}
+
 }
 
 
@@ -2561,6 +2646,30 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
 }
 
 @media (min-width: 821px) {
+
+
+/* Conexões e parcerias - Desktop */
+
+  .grasi-partners {
+    padding: 70px 32px;
+  }
+
+  .partners-heading {
+    margin-bottom: 45px;
+  }
+
+  .partners-heading h2 {
+    font-size: 48px;
+  }
+
+  .partners-grid {
+    gap: 50px;
+  }
+
+  .partner-logo {
+    width: 150px;
+    height: 100px;
+  }
 
   .feature.feature-studio {
     width: 100vw;
@@ -2631,6 +2740,14 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
     url("../assets/imagens/imagem-spa3.jpg");
 }
 
+#franquias {
+    padding-top: 40px;
+    padding-bottom: 45px;
+}
+
+#franquias > .procedures-heading h2 {
+    margin: 0 0 20px;
+}
 
 #franquias .procedure-photo {
   height: 250px;
@@ -2641,11 +2758,20 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
   padding: 25px;
 }
 
+main > .procedures-heading:has(+ .corporativo-banner-mobile) {
+    margin-top: 45px;
+}
+
+main > .procedures-heading:has(+ .corporativo-banner-mobile) h2 {
+    margin-bottom: 20px;
+}
+
 .corporativo-grid {
   gap: 60px;
-  margin-top: 40px;
-  margin-bottom: 80px;
+  margin-top: 30px;
+  margin-bottom: -50px;
 }
+
 
 .corporativo-item {
   grid-template-columns: 1fr 1fr;
@@ -2686,10 +2812,15 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
   padding: 80px 40px;
 }
 
+.corporativo-cta h2 {
+    font-size: 45px;
+}
+
 .corporativo-diferenciais {
   grid-template-columns: repeat(3, 1fr);
   gap: 50px;
   margin: 35px auto 45px;
+  margin-top: -40px;
 }
 
 .corporativo-diferencial h3 {
@@ -2893,7 +3024,17 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
   font-size: 13px;
 }
 
+.footer-brand img {
+    width: 140px;
+    margin-top: -30px;
+    margin-bottom: -30px;
+}
 
+.footer-intro > p {
+    width: 140px;
+    text-align: center;
+    margin: 0;
+}
 
 
 }
@@ -3412,6 +3553,16 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
   .procedures-list {
     padding: 62px 22px 72px;
   }
+  
+#franquias {
+    padding-top: 25px;
+    padding-bottom: 30px;
+}
+
+#franquias > .procedures-heading h2 {
+    margin: 0 0 15px;
+}
+  
 
   .procedure-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -3452,6 +3603,23 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
   .footer-main {
     gap: 27px;
   }
+
+.footer-brand img {
+    width: 120px;
+    margin: -45px auto -25px;
+}
+
+.footer-brand {
+    margin: 0 auto;
+}
+
+.footer-intro > p {
+    width: 100%;
+    text-align: center;
+    margin: 0;
+}
+
+
   .grasi-testimonials {
     padding: 60px 24px;
   }
@@ -3505,6 +3673,14 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
     border-radius: 42px 12px 12px 42px;
   }
 
+main > .procedures-heading:has(+ .corporativo-banner-mobile) {
+    margin-top: 35px;
+}
+
+main > .procedures-heading:has(+ .corporativo-banner-mobile) h2 {
+    margin-bottom: 25px;
+}
+
   .grasi-hero .detail-photo,
   .detail-gallery .photo-slot {
     border-radius: 42px 12px 42px 12px;
@@ -3513,7 +3689,21 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
 
 .corporativo-grid {
   gap: 45px;
-  margin-bottom: 40px;
+  margin-bottom: -20px;
+  padding-top: 20px;
+}
+
+.corporativo-banner-mobile {
+    display: block;
+    width: 100%;
+    margin: 25px auto;
+}
+
+.corporativo-banner-mobile img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
 }
 
 .corporativo-item {
@@ -3548,6 +3738,7 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
   grid-template-columns: 1fr;
   gap: 30px;
   margin: 25px auto 35px;
+  margin-top: -50px;
 }
 
 .corporativo-diferencial h3 {
@@ -3600,7 +3791,7 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
 /* Catálogo */
 
 .catalogo-procedimentos {
-  padding: 5px 70px;
+  padding: 30px 16px;
 }
 
 .catalogo-titulo h2 {
@@ -3640,6 +3831,8 @@ main > section.scroll-story-section.is-in-view .scroll-story-image {
 }
 
 .catalogo-busca {
+  width: 100%;
+  max-width: none;
   margin-bottom: 30px;
 }
 
