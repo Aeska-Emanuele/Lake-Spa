@@ -1017,9 +1017,9 @@ h2 em {
   color: var(--color-primary);
 }
 
-.voucher-heading > p:last-child {
+.voucher-heading > p:not(.eyebrow) {
   max-width: 390px;
-  color: var(--lake-muted);
+  color: #222222;
   font-size: 13px;
   line-height: 1.9;
 }
@@ -2207,7 +2207,7 @@ h2 em {
 .testimonials-intro {
   max-width: 460px;
   margin: 0 auto;
-  color: var(--color-primary-dark);
+  color: #222222;
   font-size: 13px;
   line-height: 1.8;
 }
@@ -2252,7 +2252,7 @@ h2 em {
 
 .testimonial-card blockquote {
   margin: 0 0 20px;
-  color: var(--color-primary-dark);
+  color: #222222;
   font-size: 13px;
   line-height: 1.85;
 }
