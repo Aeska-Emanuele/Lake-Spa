@@ -286,3 +286,94 @@ if (detailHero) {
 
   observer.observe(detailHero);
 }
+
+/* Carrossel da Grasiela - somente desktop */
+
+(() => {
+
+    const hero = document.querySelector(".grasi-hero");
+
+    if (!hero) return;
+
+    const fotos = Array.from(
+        hero.querySelectorAll(".detail-photo img")
+    );
+
+    const anterior = hero.querySelector(".grasi-carousel-prev");
+    const proximo = hero.querySelector(".grasi-carousel-next");
+
+    if (fotos.length !== 3 || !anterior || !proximo) return;
+
+    const desktop = window.matchMedia("(min-width: 821px)");
+
+    const reduzido = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    );
+
+    const originais = fotos.map(
+        foto => foto.getAttribute("src")
+    );
+
+    let atual = 1;
+    let animando = false;
+    let temporizador;
+
+    function atualizarFotos() {
+
+        fotos[0].src = originais[(atual + 2) % 3];
+        fotos[1].src = originais[atual];
+        fotos[2].src = originais[(atual + 1) % 3];
+
+    }
+
+    function girar(direcao) {
+
+        if (!desktop.matches || animando) return;
+
+        atual = (atual + direcao + 3) % 3;
+
+        if (reduzido.matches) {
+            atualizarFotos();
+            return;
+        }
+
+        animando = true;
+
+        hero.classList.add("is-changing");
+
+        temporizador = setTimeout(() => {
+
+            atualizarFotos();
+
+            hero.classList.remove("is-changing");
+
+            animando = false;
+
+        }, 250);
+
+    }
+
+    anterior.addEventListener("click", () => {
+        girar(-1);
+    });
+
+    proximo.addEventListener("click", () => {
+        girar(1);
+    });
+
+    // Restaura a fotografia original no mobile
+
+    desktop.addEventListener("change", () => {
+
+        clearTimeout(temporizador);
+
+        atual = 1;
+        animando = false;
+
+        hero.classList.remove("is-changing");
+
+        atualizarFotos();
+
+    });
+
+})();
