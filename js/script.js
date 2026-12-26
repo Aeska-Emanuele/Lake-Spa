@@ -89,6 +89,7 @@
       section.querySelectorAll(revealSelectors).forEach((element) => {
         // Não anima individualmente os campos do formulário.
         if (element.closest(".voucher-fields")) return;
+        if (element.closest(".grasi-hero")) return;
 
         element.classList.add("scroll-reveal");
         revealTargets.add(element);
@@ -290,90 +291,74 @@ if (detailHero) {
 /* Carrossel da Grasiela - somente desktop */
 
 (() => {
-
     const hero = document.querySelector(".grasi-hero");
 
     if (!hero) return;
 
-    const fotos = Array.from(
-        hero.querySelectorAll(".detail-photo img")
+    const cards = Array.from(
+        hero.querySelectorAll(":scope > .detail-photo")
     );
 
     const anterior = hero.querySelector(".grasi-carousel-prev");
     const proximo = hero.querySelector(".grasi-carousel-next");
 
-    if (fotos.length !== 3 || !anterior || !proximo) return;
+    if (cards.length !== 3 || !anterior || !proximo) return;
 
     const desktop = window.matchMedia("(min-width: 821px)");
 
-    const reduzido = window.matchMedia(
-        "(prefers-reduced-motion: reduce)"
-    );
+    const classes = [
+        "grasi-carousel-left",
+        "grasi-carousel-center",
+        "grasi-carousel-right"
+    ];
 
-    const originais = fotos.map(
-        foto => foto.getAttribute("src")
-    );
+    const originais = cards.map((card, index) => {
+        const posicao = classes.findIndex(
+            classe => card.classList.contains(classe)
+        );
 
-    let atual = 1;
+        return posicao === -1 ? index : posicao;
+    });
+
+    let posicoes = [...originais];
     let animando = false;
     let temporizador;
 
-    function atualizarFotos() {
-
-        fotos[0].src = originais[(atual + 2) % 3];
-        fotos[1].src = originais[atual];
-        fotos[2].src = originais[(atual + 1) % 3];
-
+    function atualizarCards() {
+        cards.forEach((card, index) => {
+            card.classList.remove(...classes);
+            card.classList.add(classes[posicoes[index]]);
+        });
     }
 
     function girar(direcao) {
-
         if (!desktop.matches || animando) return;
-
-        atual = (atual + direcao + 3) % 3;
-
-        if (reduzido.matches) {
-            atualizarFotos();
-            return;
-        }
 
         animando = true;
 
-        hero.classList.add("is-changing");
+        posicoes = posicoes.map(
+            posicao => (posicao + direcao + 3) % 3
+        );
+
+        atualizarCards();
 
         temporizador = setTimeout(() => {
-
-            atualizarFotos();
-
-            hero.classList.remove("is-changing");
-
             animando = false;
-
-        }, 250);
-
+        }, 650);
     }
 
-    anterior.addEventListener("click", () => {
-        girar(-1);
-    });
+    anterior.addEventListener("click", () => girar(1));
 
-    proximo.addEventListener("click", () => {
-        girar(1);
-    });
-
-    // Restaura a fotografia original no mobile
+    proximo.addEventListener("click", () => girar(-1));
 
     desktop.addEventListener("change", () => {
-
         clearTimeout(temporizador);
 
-        atual = 1;
+        posicoes = [...originais];
         animando = false;
 
-        hero.classList.remove("is-changing");
-
-        atualizarFotos();
-
+        atualizarCards();
     });
 
+    atualizarCards();
 })();
