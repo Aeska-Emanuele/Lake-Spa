@@ -10,7 +10,7 @@
   --lake-sage-soft: #f3f6f8;
 
   --lake-text: #3c6a85;
-  --lake-muted: #74838b;
+  --lake-muted: #222222;
   --lake-line: rgba(60, 106, 133, 0.24);
 
   --font-title: "Playfair Display", Georgia, "Times New Roman", serif;
@@ -953,7 +953,7 @@ h2 em {
 .massage-caption strong {
   position: relative;
   display: inline-block;
-  color: var(--color-primary-dark);
+  color: #222222;
   font-family: var(--font-body);
   font-size: 12px;
   font-weight: 500;
@@ -1314,7 +1314,7 @@ h2 em {
 .select-cta > p:not(.eyebrow) {
   max-width: 480px;
   margin: 0 auto 22px;
-  color: var(--color-primary-dark);
+  color: #222222;
   font-size: 13px;
 }
 
@@ -1597,6 +1597,10 @@ h2 em {
   margin: 10px 0 0;
   color: var(--color-primary-dark);
   font-size: clamp(34px, 4vw, 50px);
+}
+
+.procedures-heading > p:not(.eyebrow) {
+  color: #222222;
 }
 
 .procedure-grid {
@@ -1913,7 +1917,7 @@ h2 em {
 }
 
 .vitality-copy > p {
-  color: #3c6a85;
+  color: #222222;
   line-height: 1.85;
 }
 
@@ -1938,6 +1942,7 @@ h2 em {
 
 .vitality-beneficio span {
   font-size: 11px;
+  color: #222222;
 }
 
 .vitality-copy .massage-cta {
@@ -2002,6 +2007,7 @@ h2 em {
 .saude-integrada-beneficios li {
   padding: 10px 0;
   border-bottom: 1px solid var(--lake-line);
+  color: #222222;
 }
 
 .saude-integrada-beneficios li::before {
@@ -2631,7 +2637,8 @@ color: var(--color-primary);
 .corporativo-diferencial p {
   margin: 0;
   line-height: 1.8;
-  color: var(--color-primary);
+  color: #222222;
+
 
 .corporativo-cta > p:not(.eyebrow) {
     color: var(--color-primary);
@@ -4551,4 +4558,26 @@ main > .procedures-heading:has(+ .corporativo-banner-mobile) h2 {
     .detail-gallery[aria-label="Fotografias da Grasi e do Studio"] {
         display: none !important;
     }
+}
+
+@media (max-width: 820px) {
+
+  .hero-planos .hero-copy {
+    grid-column: 1 / -1;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .hero-planos h1 {
+    font-size: 32px;
+    transform: none;
+  }
+
+  .hero-planos .hero-copy > p:not(.eyebrow) {
+    width: 100%;
+    margin: 0 auto;
+    transform: none;
+  }
+
 }
