@@ -3439,11 +3439,12 @@ main > .procedures-heading:has(+ .corporativo-banner-mobile) h2 {
     display: none;
   }
 
-  .hero {
+ .hero {
     position: relative;
     overflow: hidden;
     background-attachment: scroll;
-  }
+    grid-template-columns: minmax(0, 1fr);
+}
 
   .hero-collage {
     width: min(100%, 500px);
@@ -3530,39 +3531,37 @@ main > .procedures-heading:has(+ .corporativo-banner-mobile) h2 {
   }
 
 .hero-copy {
-  width: 100%;
-  max-width: none;
-  margin: 0;
-  padding: 20px 0 0;
-  text-align: left;
-  border-radius: 0;
-  background: transparent;
-  translate: -8px 0;
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 20px 0 0;
+    text-align: center;
+    border-radius: 0;
+    background: transparent;
 }
 
-  .hero-copy .eyebrow {
+.hero-copy .eyebrow {
     color: #fff;
-    transform: translate(90px);
-  }
+    transform: none;
+}
 
-  .hero h1 {
+.hero h1 {
     margin: 14px 0 20px;
     color: #fff;
     font-size: clamp(42px, 8vw, 62px);
     line-height: 1.05;
-    transform: translate(90px);
-  }
+    transform: none;
+}
 
-  .hero-copy > p:not(.eyebrow) {
-
-  width: calc(100% + 165px);
-  margin: 0 auto 1px;
-  transform: none;
-  text-align: center;
-  color: #fff;
-  font-size: 15px;
-  line-height: 1.6;
-  }
+.hero-copy > p:not(.eyebrow) {
+    width: 100%;
+    margin: 0 auto 1px;
+    transform: none;
+    text-align: center;
+    color: #fff;
+    font-size: 15px;
+    line-height: 1.6;
+}
 
   .hero-planos {
   background-image: url("../assets/imagens/imagem-spa3.jpg");
