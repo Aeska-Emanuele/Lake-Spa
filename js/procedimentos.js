@@ -197,7 +197,7 @@
       nome: "Vinhoterapia",
       duracao: "2 horas",
       valor: "R$ 578,00",
-      imagem: "vinhoterapia.jpg",
+      imagem: "Vinhoterapia.jpg",
       link:"https://lakespaselect.com/vinhoterapia-",
       descricao: "Um ritual com esfoliação corporal, hidratação com óleo vegetal, massagem relaxante e banho de imersão com cromoterapia, acompanhado de vinho, uvas e chocolate."
     },
@@ -247,7 +247,7 @@
       nome: "Day Spa + Relaxamento Casal",
       duracao: "4 horas",
       valor: "A partir de R$ 1.520,00",
-      imagem: "day-spa-casal.jpg",
+      imagem: "Day-Spa-Casal.jpg",
       descricao: "Uma experiência a dois com escalda-pés, massagem relaxante corporal, banho de imersão, massagem craniana e argiloterapia facial. Aos sábados, domingos e feriados: R$ 1.740,00, mediante disponibilidade."
     },
 
