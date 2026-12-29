@@ -53,7 +53,7 @@
       nome: "Day Relax",
       duracao: "1 dia",
       valor: "A partir de R$ 1.365,00",
-      imagem: "day-relax.jpg",
+      imagem: "day-relax-procedimento.jpg",
       link: "https://lakespaselect.com/momento-deguste",
       descricao: "Uma experiência com hospedagem no hotel eSuites, café da manhã, escalda-pés, massagem craniana, massagem relaxante, banho de imersão com cromoterapia e argiloterapia facial. Sujeito à disponibilidade de hospedagem."
     },
@@ -85,7 +85,7 @@
       nome: "Massagem Relaxante com Banho de Imersão",
       duracao: "1h20min",
       valor: "R$ 393,00",
-      imagem: "relaxante-imersao.jpg",
+      imagem: "massagem-com-banho.jpg",
       link: "https://lakespaselect.com/experiencia-ritual-de-equilibrio-and-luz",
       descricao: "Uma combinação de massagem relaxante e banho de imersão preparado com sais, espuma e óleos essenciais, proporcionando uma experiência sensorial de cuidado."
     },
@@ -95,7 +95,7 @@
       nome: "Lake Massagem",
       duracao: "1h20min",
       valor: "R$ 368,00",
-      imagem: "lake-massagem.jpg",
+      imagem: "lake-massagem.png",
       link:"https://lakespaselect.com/experiencia-janeiro-reset-total",
       descricao: "Uma experiência que começa com escalda-pés, seguida de massagem relaxante em todo o corpo, associada a técnicas de alongamento."
     },
@@ -105,7 +105,7 @@
       nome: "Massagem Craniana",
       duracao: "45 minutos",
       valor: "R$ 231,00",
-      imagem: "Massagem-Craniana.jpg",
+      imagem: "massagem-craniana-procedimento.jpg",
       link:"https://lakespaselect.com/massagem-craniana",
       descricao: "Massagem com foco no couro cabeludo, face, pescoço e ombros, dedicada ao relaxamento e ao alívio das tensões acumuladas."
     },
@@ -115,7 +115,7 @@
       nome: "Massagem Relaxante com Pedras Quentes",
       duracao: "1 hora",
       valor: "R$ 289,00",
-      imagem: "pedras-quentes.jpg",
+      imagem: "massagem-com-pedras-procedimento.jpg",
       link:"https://lakespaselect.com/massagem-relaxante-com-pedras-quentes",
       descricao: "Uma combinação de técnicas de massagem corporal com o calor das pedras, favorecendo o relaxamento muscular e proporcionando uma agradável sensação de conforto."
     },
@@ -165,7 +165,7 @@
       nome: "Massagem Deguste",
       duracao: "30 minutos",
       valor: "R$ 185,00",
-      imagem: "massagem-deguste.jpg",
+      imagem: "massagem-desguste.jpg",
       link:"https://lakespaselect.com/massagem-deguste",
       descricao: "Uma pausa de cuidado com foco nas costas, ombros e pescoço, ideal para quem dispõe de pouco tempo."
     },
@@ -229,7 +229,7 @@
       nome: "Day Spa + Vitalidade Casal",
       duracao: "8 horas",
       valor: "R$ 2.760,00",
-      imagem: ".jpg",
+      imagem: "daysp+vitalidade-casal.jpg",
       descricao: "Nossa experiência mais completa para compartilhar momentos de relaxamento, massagens, banho de imersão, cuidados corporais e faciais e pausas para alimentação."
     },
 
@@ -238,7 +238,7 @@
       nome: "Day Spa + Autocuidado Casal",
       duracao: "6 horas",
       valor: "R$ 2.078,00",
-      imagem: "autocuidado-casal.jpg",
+      imagem: "dayspa+autocuidado-casal.jpg",
       descricao: "Uma jornada de autocuidado a dois com escalda-pés, esfoliação, hidratação, massagem com pedras quentes, banho de imersão, massagem craniana e cuidados faciais."
     },
 
@@ -336,7 +336,7 @@
       nome: "Massagem Futura Mamãe",
       duracao: "1 hora",
       valor: "R$ 289,00",
-      imagem: "Massagem-Futura-Mamãe.jpg",
+      imagem: "futura-mamae.jpg",
       link:"https://lakespaselect.com/massagem-futura-mamae",
       descricao: "Protocolo com movimentos suaves e técnicas adaptadas à gestação. Consulte nossa equipe sobre o período gestacional indicado e as condições para atendimento."
     },
@@ -368,7 +368,7 @@
       nome: "Ozonioterapia",
       duracao: "1 hora",
       valor: "R$ 289,00",
-      imagem: "ozonioterapia.jpg",
+      imagem: "ozonioterapia.png",
       link:"https://lakespaselect.com/ozonioterapia",
       descricao: "Procedimento realizado mediante avaliação profissional. Consulte nossa equipe sobre indicações, limitações e contraindicações."
     },
@@ -408,7 +408,7 @@
       nome: "Lipocavitação + Modeladora Localizada",
       duracao: "1 hora",
       valor: "R$ 289,00",
-      imagem: "lipocavitacao.jpg",
+      imagem: "modeladora-localizada.jpg",
       link:"https://lakespaselect.com/lipocavitacao-modeladora-localizada",
       descricao: "Protocolo estético que combina tecnologia de ultrassom e massagem modeladora localizada, mediante avaliação individual."
     },
@@ -430,7 +430,7 @@
       nome: "Programa de Saúde Integrada",
       duracao: "3 a 15 dias",
       valor: "Diária a partir de R$ 1.260,00",
-      imagem: "saude-integrada.jpg",
+      imagem: "saude-integarada-procedimento.jpg",
       link:"https://lakespaselect.com/saude-integrada",
       descricao: "Programa personalizado com hospedagem, alimentação balanceada, acompanhamento nutricional, exercícios orientados, apoio psicológico, massagens, terapias integrativas e cuidados estéticos."
     },

@@ -164,39 +164,39 @@
         return typeof value === "string" ? value.trim() : "";
       };
 
-      const message = [
-        "Olá! Gostaria de solicitar um voucher-presente no Lake Spa.",
-        "",
-        "DADOS DO COMPRADOR",
-        `Nome completo: ${getValue("comprador")}`,
-        `Data de nascimento: ${
-          getValue("nascimento_comprador") || "Não informada"
-        }`,
-        `CPF: ${getValue("cpf")}`,
-        `WhatsApp: ${getValue("whatsapp_comprador")}`,
-        `E-mail: ${getValue("email") || "Não informado"}`,
-        "",
-        "DADOS DO PRESENTEADO",
-        `Nome: ${getValue("presenteado")}`,
-        `WhatsApp: ${
-          getValue("whatsapp_presenteado") || "Não informado"
-        }`,
-        `Data de nascimento: ${
-          getValue("nascimento_presenteado") || "Não informada"
-        }`,
-        "",
-        "DETALHES DO VOUCHER",
-        `Pagamento: ${getValue("pagamento")}`,
-        `Massagem/procedimento: ${getValue("massagem")}`,
-        `Forma de entrega: ${getValue("entrega")}`,
-        `Ocasião: ${getValue("ocasiao") || "Não informada"}`,
-        "",
-        "Dedicatória:",
-        getValue("dedicatoria") || "Sem dedicatória.",
-        "",
-        "Gostaria de receber as orientações para confirmar o voucher, o valor e o pagamento.",
-        "Estou ciente de que o agendamento deve ser solicitado em até 60 dias e está sujeito à disponibilidade do Spa."
-      ].join("\n");
+const message = [
+  "Olá! Gostaria de solicitar um voucher-presente no Lake Spa.",
+  "",
+  "*DADOS DO COMPRADOR*",
+  `Nome completo: ${getValue("comprador")}`,
+  `Data de nascimento: ${
+    getValue("nascimento_comprador") || "Não informada"
+  }`,
+  `CPF: ${getValue("cpf")}`,
+  `WhatsApp: ${getValue("whatsapp_comprador")}`,
+  `E-mail: ${getValue("email") || "Não informado"}`,
+  "",
+  "*DADOS DO PRESENTEADO*",
+  `Nome: ${getValue("presenteado")}`,
+  `WhatsApp: ${
+    getValue("whatsapp_presenteado") || "Não informado"
+  }`,
+  `Data de nascimento: ${
+    getValue("nascimento_presenteado") || "Não informada"
+  }`,
+  "",
+  "*DETALHES DO VOUCHER*",
+  `Pagamento: ${getValue("pagamento")}`,
+  `Massagem/procedimento: ${getValue("massagem")}`,
+  `Forma de entrega: ${getValue("entrega")}`,
+  `Ocasião: ${getValue("ocasiao") || "Não informada"}`,
+  "",
+  "*Dedicatória:*",
+  getValue("dedicatoria") || "Sem dedicatória.",
+  "",
+  "Gostaria de receber as orientações para confirmar o voucher, o valor e o pagamento.",
+  "Estou ciente de que o agendamento deve ser solicitado em até 60 dias e está sujeito à disponibilidade do Spa."
+].join("\n");
 
       const whatsappNumber = "553187996633";
       const whatsappUrl =

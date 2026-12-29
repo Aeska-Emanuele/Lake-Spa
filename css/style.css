@@ -3537,6 +3537,7 @@ main > .procedures-heading:has(+ .corporativo-banner-mobile) h2 {
   text-align: left;
   border-radius: 0;
   background: transparent;
+  translate: -8px 0;
 }
 
   .hero-copy .eyebrow {
