@@ -145,7 +145,7 @@
       nome: "Escalda-pés",
       duracao: "30 minutos",
       valor: "R$ 185,00",
-      imagem: "escalda-pes.jpg",
+      imagem: "Escalda-pés.png",
       link:"https://lakespaselect.com/escalda-pes",
       descricao: "Imersão dos pés em água aquecida, com sais, ervas e aromaterapia, finalizada com uma relaxante massagem podal."
     },
